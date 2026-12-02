@@ -14,6 +14,8 @@
 
 Not in people's hands yet? Start with the [app basics](../README.md#app-people-install).
 
+Every item says **how** to do it and what **done** looks like.
+
 ![high] Do it first &nbsp;&nbsp; ![medium] Do it soon after &nbsp;&nbsp; ![low] Nice to have
 
 <br>
@@ -26,22 +28,36 @@ Not in people's hands yet? Start with the [app basics](../README.md#app-people-i
 
 <br clear="left">
 
-- [ ] **Ten people you know installed it and told you where they got stuck.** ![high]<br>
-  Fix those spots before anyone else sees it.<br>
+- [ ] **Ten people you know installed it and told you where they got stuck.** ![high]
+
+  **How:** Send them a beta build and ask them to use it for a real task. Ask where they hesitated.<br>
+  **Done when:** Ten people have used it and you have fixed what came up more than once.<br>
   🛠 [TestFlight](https://developer.apple.com/testflight/) for iPhone and Mac betas
 
-- [ ] **A new user reaches the useful part within a minute.** ![high]<br>
-  Leave sign-up until it is actually needed.
+- [ ] **A new user reaches the useful part within a minute.** ![high]
 
-- [ ] **You posted it in three places where its users are.** ![high]<br>
-  With a short screen recording.
+  **How:** Time a first run on a fresh install. Remove or delay every screen before the useful part, sign-up included.<br>
+  **Done when:** A first-time user gets something done in under 60 seconds.
+
+- [ ] **You posted it in three places where its users are.** ![high]
+
+  **How:** Record a short screen video of the app doing its main job and post it with a line on who it is for.<br>
+  **Done when:** Three posts are up and you have replied to every comment.
 
 - [ ] **People can send feedback from inside the app.** ![medium]
 
+  **How:** Add a "Send feedback" item to the menu or settings that opens an email to you or a short form.<br>
+  **Done when:** A test message sent from the app reaches you.
+
 - [ ] **A stranger installs it.** ![high]
 
-- [ ] **A stranger leaves a rating or review.** ![high]<br>
-  You are on step 3.
+  **How:** Keep posting and fixing what testers found.<br>
+  **Done when:** Your store or analytics dashboard shows installs you cannot account for.
+
+- [ ] **A stranger leaves a rating or review.** ![high]
+
+  **How:** Ask happy users directly.<br>
+  **Done when:** A review from someone you do not know is on your listing. You are on step 3.
 
 <br>
 
@@ -53,22 +69,38 @@ Not in people's hands yet? Start with the [app basics](../README.md#app-people-i
 
 <br clear="left">
 
-- [ ] **The words people search for in the store are in your name or first line.** ![high]<br>
-  Their words, not your name for the feature.<br>
+- [ ] **The words people search for in the store are in your name or first line.** ![high]
+
+  **How:** Type what your app does into the store search and note the words the top results use. Put the best ones in your subtitle or first line.<br>
+  **Done when:** Searching those words shows your app.<br>
   📖 [Apple: creating your product page](https://developer.apple.com/app-store/product-page/)
 
-- [ ] **The app asks for a rating at a good moment.** ![high]<br>
-  Right after it has done its job well, never on first launch.<br>
+- [ ] **The app asks for a rating at a good moment.** ![high]
+
+  **How:** Use the system rating prompt right after the app has done its job well. Never on first launch.<br>
+  **Done when:** New ratings arrive every week without you asking by hand.<br>
   📖 [Apple: ratings and reviews](https://developer.apple.com/app-store/ratings-and-reviews/)
 
 - [ ] **Updates come out regularly and say what changed.** ![medium]
 
+  **How:** Ship small updates often and write the notes for users, not for yourself.<br>
+  **Done when:** Your last three updates have real notes.
+
 - [ ] **Every review gets a reply.** ![medium]<br>
-  Especially the bad ones. Other people read your replies.
+  Other people read your replies.
+
+  **How:** Check reviews weekly and answer each one, the bad ones first.<br>
+  **Done when:** No review is left without a reply.
 
 - [ ] **You know how many people still use it a week after installing.** ![high]
 
-- [ ] **Crashes reach you.** ![high]<br>
+  **How:** Open the retention report in your store analytics or analytics tool and read the day-7 number.<br>
+  **Done when:** You know the number and check it after every update.
+
+- [ ] **Crashes reach you.** ![high]
+
+  **How:** Add a crash reporter and cause a test crash.<br>
+  **Done when:** The test crash shows in the dashboard with the line that caused it.<br>
   🛠 [Sentry](https://sentry.io) · [Firebase Crashlytics](https://firebase.google.com/products/crashlytics)
 
 <br>
@@ -82,11 +114,29 @@ Not in people's hands yet? Start with the [app basics](../README.md#app-people-i
 <br clear="left">
 
 - [ ] **4 stars or more, from at least 50 ratings.** ![high]
+
+  **How:** Fix what the low ratings mention most, then keep the rating prompt running.<br>
+  **Done when:** Your listing shows 4.0 or higher from 50 or more ratings.
+
 - [ ] **Half the people who install it still use it a week later.** ![high]
+
+  **How:** Find where new users drop off in their first session and fix that step first.<br>
+  **Done when:** Day-7 retention is 50% or more.
+
 - [ ] **You can describe one way of getting installs in numbers.** ![high]
+
+  **How:** For your best source, count last month's listing views and installs.<br>
+  **Done when:** You can say "this many views, this many installs" from memory.
+
 - [ ] **The questions you answer most have help pages.** ![medium]
-- [ ] **If it stays free, people can fund it.** ![medium]<br>
-  Sponsors, donations or a paid tier.
+
+  **How:** Each time you answer a question for the third time, turn the answer into a page and link it from the app.<br>
+  **Done when:** You can answer most support emails with a link.
+
+- [ ] **If it stays free, people can fund it.** ![medium]
+
+  **How:** Add sponsors, donations or a paid tier.<br>
+  **Done when:** Money has come in from at least one of them.
 
 <br>
 

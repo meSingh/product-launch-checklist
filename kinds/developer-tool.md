@@ -14,6 +14,8 @@
 
 Not published yet? Start with the [developer tool basics](../README.md#tool-for-developers). If it is open source, the [open source project](open-source.md) list applies too. If you charge for it, use the [paid web app](paid-web-app.md) list for selling it.
 
+Every item says **how** to do it and what **done** looks like.
+
 ![high] Do it first &nbsp;&nbsp; ![medium] Do it soon after &nbsp;&nbsp; ![low] Nice to have
 
 <br>
@@ -26,24 +28,38 @@ Not published yet? Start with the [developer tool basics](../README.md#tool-for-
 
 <br clear="left">
 
-- [ ] **Every command or call is documented with an example.** ![high]<br>
-  Each example runs as written.
+- [ ] **Every command or call is documented with an example.** ![high]
+
+  **How:** List every public command, function or endpoint. Give each one a short example and run it to make sure it works.<br>
+  **Done when:** Nothing public is missing from the docs.
 
 - [ ] **AI agents can learn your tool from one page.** ![high]<br>
-  What it does, how to sign in and the main calls. More developers now try a tool through their agent first.<br>
+  More developers now try a tool through their agent first.
+
+  **How:** Write one page with what it does, how to sign in and the main calls. Give the link to an agent and ask it to use your tool.<br>
+  **Done when:** The agent makes a working call without asking you anything.<br>
   📖 [llmstxt.org](https://llmstxt.org) · [Model Context Protocol](https://modelcontextprotocol.io)
 
-- [ ] **You posted it with something real built with it.** ![high]<br>
-  Where its users are. A short terminal recording works well.<br>
+- [ ] **You posted it with something real built with it.** ![high]
+
+  **How:** Build a small real thing with your tool. Record the terminal and post it where its users are.<br>
+  **Done when:** The post is up and every comment has a reply.<br>
   🛠 [VHS](https://github.com/charmbracelet/vhs) turns a script into a terminal GIF
 
-- [ ] **It is on the lists and registries for its field.** ![medium]<br>
-  The awesome lists for your language, and the MCP registry for an MCP server.
+- [ ] **It is on the lists and registries for its field.** ![medium]
+
+  **How:** Send a pull request to the awesome lists for your language. For an MCP server, submit it to the MCP registry.<br>
+  **Done when:** It is listed in at least one.
 
 - [ ] **People can report problems and get a reply within two days.** ![high]
 
-- [ ] **A developer you do not know uses it.** ![high]<br>
-  You are on step 3.
+  **How:** Turn on Issues, or put a support email in the README. Turn on notifications.<br>
+  **Done when:** No report has waited more than two days.
+
+- [ ] **A developer you do not know uses it.** ![high]
+
+  **How:** Keep posting and answering.<br>
+  **Done when:** Downloads, an issue or a mention comes from someone you have never met. You are on step 3.
 
 <br>
 
@@ -56,13 +72,30 @@ Not published yet? Start with the [developer tool basics](../README.md#tool-for-
 <br clear="left">
 
 - [ ] **Your docs link to three real things people built with it.** ![high]
-- [ ] **Releases come out regularly and say what changed.** ![high]<br>
+
+  **How:** Ask users what they made and ask permission to link it.<br>
+  **Done when:** A "Built with" section in the docs has three links.
+
+- [ ] **Releases come out regularly and say what changed.** ![high]
+
+  **How:** Automate the changelog and version bump so releasing takes one step.<br>
+  **Done when:** Your last three releases each have notes.<br>
   🛠 [Changesets](https://github.com/changesets/changesets) · [release-please](https://github.com/googleapis/release-please)
-- [ ] **There is a guide for the job most people install it for.** ![high]<br>
-  Start to finish.
+
+- [ ] **There is a guide for the job most people install it for.** ![high]
+
+  **How:** Ask users what they use it for. Write that one task from start to finish.<br>
+  **Done when:** The guide is linked from the top of the README.
+
 - [ ] **Other projects depend on it.** ![medium]
-- [ ] **Breaking changes are announced before they land.** ![high]<br>
-  A warning in one release, the change in the next.
+
+  **How:** Check the dependents tab on npm or the "Used by" count on GitHub.<br>
+  **Done when:** At least a handful of public projects use it.
+
+- [ ] **Breaking changes are announced before they land.** ![high]
+
+  **How:** Print a deprecation warning in one release and make the change in the next.<br>
+  **Done when:** Your last breaking change had a warning a release earlier.
 
 <br>
 
@@ -74,14 +107,36 @@ Not published yet? Start with the [developer tool basics](../README.md#tool-for-
 
 <br clear="left">
 
-- [ ] **You released 1.0 and said what stays stable.** ![high]<br>
+- [ ] **You released 1.0 and said what stays stable.** ![high]
+
+  **How:** List what you promise not to break. Tag `v1.0.0` and put the list in the release notes.<br>
+  **Done when:** 1.0 is published with that list.<br>
   📖 [Semantic Versioning](https://semver.org)
+
 - [ ] **Tests run on every change.** ![high]
-- [ ] **People know how to report a security problem privately.** ![high]<br>
-  A `SECURITY.md` with a private way to report.
+
+  **How:** Add a workflow that runs your tests on each pull request.<br>
+  **Done when:** Pull requests show a green tick or a red cross from the tests.
+
+- [ ] **People know how to report a security problem privately.** ![high]
+
+  **How:** Add a `SECURITY.md` and turn on "Private vulnerability reporting" in the repo settings.<br>
+  **Done when:** The Security tab shows a "Report a vulnerability" button.
+
 - [ ] **There is an upgrade guide from each older major version.** ![medium]
+
+  **How:** For each major version, list what changed and what to edit.<br>
+  **Done when:** A user on any older version can follow a guide to the latest.
+
 - [ ] **Someone else can publish a release.** ![high]
-- [ ] **An API or hosted tool has a public status page.** ![medium]<br>
+
+  **How:** Give a second maintainer publish rights on the registry and write the steps down.<br>
+  **Done when:** They have published a release without you.
+
+- [ ] **An API or hosted tool has a public status page.** ![medium]
+
+  **How:** Set up a status page and link it from your docs.<br>
+  **Done when:** It shows current status and past incidents.<br>
   🛠 [Better Stack](https://betterstack.com) · [Instatus](https://instatus.com)
 
 <br>

@@ -14,6 +14,8 @@
 
 Not live yet? Start with [Is your product ready for people?](../README.md#is-your-product-ready-for-people) and the [paid web app basics](../README.md#paid-web-app).
 
+Every item says **how** to do it and what **done** looks like.
+
 ![high] Do it first &nbsp;&nbsp; ![medium] Do it soon after &nbsp;&nbsp; ![low] Nice to have
 
 <br>
@@ -26,27 +28,41 @@ Not live yet? Start with [Is your product ready for people?](../README.md#is-you
 
 <br clear="left">
 
-- [ ] **You have a list of 20 people with the problem, by name.** ![high]<br>
-  Message each one yourself. Ask about their problem before you mention the product. Look where they already talk about it: subreddits, Discord servers, Slack groups, forums.
+- [ ] **You have a list of 20 people with the problem, by name.** ![high]
 
-- [ ] **Someone landing on your home page gets it in five seconds.** ![high]<br>
-  What it does and who it is for, on the first screen. Show it to a friend for five seconds, close it and ask them.
+  **How:** Search the subreddits, Discord servers, Slack groups and forums where people complain about the problem. Write each name in a sheet and message them one at a time. Ask about their problem before you mention the product.<br>
+  **Done when:** 20 names are on the list and you have messaged every one.
 
-- [ ] **You can see who visits and how many sign up.** ![high]<br>
-  Track sign-up as its own event so you can see where people drop off.<br>
+- [ ] **Someone landing on your home page gets it in five seconds.** ![high]
+
+  **How:** Show the page to a friend for five seconds, close it and ask what the product does. Rewrite the headline until they get it right.<br>
+  **Done when:** Three people in a row can tell you what it does and who it is for.
+
+- [ ] **You can see who visits and how many sign up.** ![high]
+
+  **How:** Add an analytics tool and record a "signed up" event when an account is created.<br>
+  **Done when:** Your dashboard shows visitors, where they came from and sign-ups as separate numbers.<br>
   🛠 [Plausible](https://plausible.io) · [PostHog](https://posthog.com) · [Umami](https://umami.is)
 
-- [ ] **Google and Bing know your site exists.** ![medium]<br>
-  See [Can Google find you?](../README.md#can-google-find-you)
+- [ ] **Google and Bing know your site exists.** ![medium]
 
-- [ ] **You posted it in three places where those people already are.** ![high]<br>
-  Write as a person: what you built, why and what feedback you want. Posts that read like an advert get removed.
+  **How:** Follow [Can Google find you?](../README.md#can-google-find-you).<br>
+  **Done when:** Your sitemap shows "Success" in Google Search Console.
 
-- [ ] **You talk to everyone who signs up.** ![high]<br>
-  Email each new user yourself within a day. Watch three of them use it on a call without helping.
+- [ ] **You posted it in three places where those people already are.** ![high]
 
-- [ ] **A stranger pays.** ![high]<br>
-  With a real card. You are on step 3.
+  **How:** Write as a person: what you built, why and what feedback you want. Read each community's rules first. Posts that read like an advert get removed.<br>
+  **Done when:** Three posts are up and you have replied to every comment.
+
+- [ ] **You talk to everyone who signs up.** ![high]
+
+  **How:** Email each new user yourself within a day. Ask what they hoped it would do. Ask three of them to share their screen and use it while you stay quiet.<br>
+  **Done when:** You have watched three people use it and written down where each got stuck.
+
+- [ ] **A stranger pays.** ![high]
+
+  **How:** Keep doing the items above. Fix what the people you watched got stuck on.<br>
+  **Done when:** A payment from someone you have never met is in your payment dashboard. You are on step 3.
 
 <br>
 
@@ -61,24 +77,39 @@ Not live yet? Start with [Is your product ready for people?](../README.md#is-you
 - [ ] **Ten customers who are not your friends.** ![high]<br>
   Friends pay to be kind. Strangers pay because it works.
 
-- [ ] **You know where each customer came from.** ![high]<br>
-  Ask "How did you hear about us?" at sign-up and check your analytics. Do more of whatever brings the most before trying anything new.
+  **How:** Repeat what brought the first one. Go back to the same places with what you have improved.<br>
+  **Done when:** Ten paying accounts belong to people you did not know before.
 
-- [ ] **Your home page uses your customers' own words.** ![high]<br>
-  Ask each one why they bought. Their words, with their name and photo if they agree, convince more than anything you write.
+- [ ] **You know where each customer came from.** ![high]
 
-- [ ] **You have a page for every search that should find you.** ![medium]<br>
-  One for each job people use it for ("invoicing for freelancers") and one for each product you get compared with ("You vs Them").
+  **How:** Add "How did you hear about us?" to sign-up and compare the answers with your analytics.<br>
+  **Done when:** You can name the one place that brings the most customers. Do more there before trying anything new.
 
-- [ ] **Visitors can see the product is alive.** ![medium]<br>
-  A public changelog with something new at least once a month.<br>
+- [ ] **Your home page uses your customers' own words.** ![high]
+
+  **How:** Ask each customer why they bought. Ask permission to quote them with their name and photo.<br>
+  **Done when:** At least three real quotes are on the home page.
+
+- [ ] **You have a page for every search that should find you.** ![medium]
+
+  **How:** List the jobs people use it for ("invoicing for freelancers") and the products you get compared with ("You vs Them"). Write one page for each.<br>
+  **Done when:** Each page is live and listed in your sitemap.
+
+- [ ] **Visitors can see the product is alive.** ![medium]
+
+  **How:** Add a public changelog page and write a short entry whenever you ship something.<br>
+  **Done when:** The page has an entry from the last month.<br>
   📖 [Keep a Changelog](https://keepachangelog.com)
 
-- [ ] **You find out why people cancel.** ![high]<br>
-  One question on the cancel screen, or an email from you the same day.
+- [ ] **You find out why people cancel.** ![high]
 
-- [ ] **Your emails land in the inbox.** ![high]<br>
-  See [Will your emails arrive?](../README.md#will-your-emails-arrive)
+  **How:** Add one required question to the cancel screen, or email each person the same day.<br>
+  **Done when:** You have a reason for every cancellation in the last month.
+
+- [ ] **Your emails land in the inbox.** ![high]
+
+  **How:** Follow [Will your emails arrive?](../README.md#will-your-emails-arrive).<br>
+  **Done when:** Sign-up and receipt emails reach the inbox at Gmail and Outlook.
 
 <br>
 
@@ -90,24 +121,37 @@ Not live yet? Start with [Is your product ready for people?](../README.md#is-you
 
 <br clear="left">
 
-- [ ] **You can describe one way of getting customers in numbers.** ![high]<br>
-  "This many visitors, this many trials, this many paid." Then you know what more traffic is worth.
+- [ ] **You can describe one way of getting customers in numbers.** ![high]
+
+  **How:** For your best channel, count last month's visitors, trials and new paying customers.<br>
+  **Done when:** You can say "this many visitors, this many trials, this many paid" from memory.
 
 - [ ] **Fewer than 5 in 100 customers leave each month.** ![high]<br>
-  Above that, new customers only replace the ones leaving.<br>
+  Above that, new customers only replace the ones leaving.
+
+  **How:** Divide the customers who cancelled last month by the customers you had at its start. Fix the top reason from your cancel answers.<br>
+  **Done when:** The number is under 5%.<br>
   🛠 Your Stripe dashboard, or [Baremetrics](https://baremetrics.com) · [ChartMogul](https://chartmogul.com)
 
-- [ ] **Customers can pay yearly.** ![medium]<br>
-  Roughly two months free is common. It brings cash forward and keeps customers longer.
+- [ ] **Customers can pay yearly.** ![medium]
 
-- [ ] **The questions you answer most have help pages.** ![medium]<br>
-  Anything you have answered three times gets a page.
+  **How:** Add a yearly price next to the monthly one. Roughly two months free is common.<br>
+  **Done when:** The pricing page shows both and someone has bought the yearly plan.
 
-- [ ] **You hear about downtime and errors, and backups restore.** ![high]<br>
-  See [Will you know when something breaks?](../README.md#will-you-know-when-something-breaks)
+- [ ] **The questions you answer most have help pages.** ![medium]
 
-- [ ] **A second way of getting customers has started.** ![medium]<br>
-  Content, partners, ads or affiliates. Start it before the first one slows.
+  **How:** Each time you answer a question for the third time, turn the answer into a page.<br>
+  **Done when:** You can answer most support emails with a link.
+
+- [ ] **You hear about downtime and errors, and backups restore.** ![high]
+
+  **How:** Follow [Will you know when something breaks?](../README.md#will-you-know-when-something-breaks).<br>
+  **Done when:** A test alert reached you and you have restored a backup once.
+
+- [ ] **A second way of getting customers has started.** ![medium]
+
+  **How:** Pick one: writing, partners, ads or affiliates. Give it a fixed slot each week.<br>
+  **Done when:** It has brought at least one paying customer.
 
 <br>
 
@@ -119,12 +163,25 @@ Not live yet? Start with [Is your product ready for people?](../README.md#is-you
 
 <br clear="left">
 
-- [ ] **Someone else answers support or ships code.** ![high]<br>
-  The business keeps going when you are ill.
+- [ ] **Someone else answers support or ships code.** ![high]
+
+  **How:** Hire a part-time contractor for whichever takes most of your week. Write down how you do it first.<br>
+  **Done when:** A week of support or a release happened without you.
+
 - [ ] **No single customer is more than a tenth of your income.** ![high]
+
+  **How:** Sort customers by what they pay. If one is above 10%, put your effort into winning others.<br>
+  **Done when:** Losing your biggest customer would not stop the business.
+
 - [ ] **Two different channels bring customers every month.** ![high]
-- [ ] **You took a week off and nothing broke.** ![medium]<br>
-  Whatever did break is your next job.
+
+  **How:** Keep investing in the second channel until it produces every month.<br>
+  **Done when:** Both channels have brought customers three months in a row.
+
+- [ ] **You took a week off and nothing broke.** ![medium]
+
+  **How:** Book the week. Tell whoever covers you how to reach you in an emergency only.<br>
+  **Done when:** You were away for seven days. Whatever did break is your next job.
 
 <br>
 
@@ -136,10 +193,20 @@ Not live yet? Start with [Is your product ready for people?](../README.md#is-you
 
 <br clear="left">
 
-- [ ] **People search for your product by name.** ![high]<br>
-  Branded searches keep growing in Search Console.
+- [ ] **People search for your product by name.** ![high]
+
+  **How:** In Search Console, filter queries by your product name and compare with last year.<br>
+  **Done when:** Searches for your name grow every quarter.
+
 - [ ] **Sales, support, product and hiring each have an owner who is not you.** ![high]
+
+  **How:** Write down who decides in each area. Hire or promote where the answer is still you.<br>
+  **Done when:** A full month passes without you making a day-to-day decision in any of them.
+
 - [ ] **Customers bring in new customers, and you can show it in numbers.** ![high]
+
+  **How:** Add a referral or invite feature and track sign-ups that come through it.<br>
+  **Done when:** You can say what share of new customers came from existing ones.
 
 [low]: ../images/low.svg
 [medium]: ../images/medium.svg

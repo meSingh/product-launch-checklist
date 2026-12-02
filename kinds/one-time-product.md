@@ -14,6 +14,8 @@
 
 Not on sale yet? Start with [Is your product ready for people?](../README.md#is-your-product-ready-for-people) and the [one-time product basics](../README.md#one-time-product).
 
+Every item says **how** to do it and what **done** looks like.
+
 ![high] Do it first &nbsp;&nbsp; ![medium] Do it soon after &nbsp;&nbsp; ![low] Nice to have
 
 <br>
@@ -26,21 +28,31 @@ Not on sale yet? Start with [Is your product ready for people?](../README.md#is-
 
 <br clear="left">
 
-- [ ] **Five people have tried it and told you what was missing.** ![high]<br>
-  Give it free to five people who would use it. Ask what they would pay.
+- [ ] **Five people have tried it and told you what was missing.** ![high]
 
-- [ ] **There is a free piece people can share.** ![high]<br>
-  A sample chapter, a small version or one component. It shows the quality of the rest.
+  **How:** Give it free to five people who would really use it. Ask what was missing and what they would pay.<br>
+  **Done when:** You have five sets of notes and have fixed what came up twice.
 
-- [ ] **You posted the free piece in three places where buyers are.** ![high]<br>
-  Lead with the free piece and link the full product at the end.
+- [ ] **There is a free piece people can share.** ![high]
 
-- [ ] **You can see how many people reach the buy button.** ![high]<br>
-  Not only who bought.<br>
+  **How:** Cut out a sample chapter, a small version or one component that is useful alone.<br>
+  **Done when:** Anyone can get it from your page without paying.
+
+- [ ] **You posted the free piece in three places where buyers are.** ![high]
+
+  **How:** Lead with the free piece and link the full product at the end.<br>
+  **Done when:** Three posts are up and you have replied to every comment.
+
+- [ ] **You can see how many people reach the buy button.** ![high]
+
+  **How:** Add an analytics tool and record a click on the buy button as an event.<br>
+  **Done when:** Your dashboard shows visitors, buy clicks and sales as three numbers.<br>
   🛠 [Plausible](https://plausible.io) · [Umami](https://umami.is)
 
-- [ ] **A stranger buys.** ![high]<br>
-  You are on step 3.
+- [ ] **A stranger buys.** ![high]
+
+  **How:** Keep sharing the free piece. If many click buy and few pay, look at your price and checkout.<br>
+  **Done when:** A sale from someone you have never met is in your dashboard. You are on step 3.
 
 <br>
 
@@ -53,14 +65,30 @@ Not on sale yet? Start with [Is your product ready for people?](../README.md#is-
 <br clear="left">
 
 - [ ] **Ten buyers who are not your friends.** ![high]
-- [ ] **Your sales page shows what buyers made with it.** ![high]<br>
-  Ask each buyer and show the best, with their permission.
-- [ ] **You have a page for every search that should find you.** ![medium]<br>
-  One for each thing people look for that your product answers ("Next.js starter with Stripe").
-- [ ] **People can see it is kept up to date.** ![medium]<br>
-  A public updates page.
+
+  **How:** Repeat what brought the first sale.<br>
+  **Done when:** Ten sales came from people you did not know.
+
+- [ ] **Your sales page shows what buyers made with it.** ![high]
+
+  **How:** Email each buyer two weeks after purchase and ask what they built. Ask permission to show it.<br>
+  **Done when:** At least three examples are on the page.
+
+- [ ] **You have a page for every search that should find you.** ![medium]
+
+  **How:** List what people type when they need your product ("Next.js starter with Stripe"). Write one page for each.<br>
+  **Done when:** Each page is live and in your sitemap.
+
+- [ ] **People can see it is kept up to date.** ![medium]
+
+  **How:** Add a public updates page and write a line each time you change the product.<br>
+  **Done when:** The page has an entry from the last two months.
+
 - [ ] **People who are not ready to buy can leave their email.** ![high]<br>
-  Most visitors do not buy on the first visit. A free piece in return for an email lets you reach them again.<br>
+  Most visitors do not buy on the first visit.
+
+  **How:** Offer the free piece in return for an email address.<br>
+  **Done when:** New addresses arrive every week and you have sent them something.<br>
   🛠 [Buttondown](https://buttondown.com) · [Kit](https://kit.com)
 
 <br>
@@ -74,11 +102,24 @@ Not on sale yet? Start with [Is your product ready for people?](../README.md#is-
 <br clear="left">
 
 - [ ] **Sales come in during months you post nothing.** ![high]
-- [ ] **Past buyers have something more to buy.** ![high]<br>
-  A second product or a bigger version. Selling to people who already trust you is far easier.
-- [ ] **Others sell it for a share.** ![medium]<br>
-  An affiliate page with clear terms.
+
+  **How:** Put your effort into search pages, your email list and affiliates, which keep working when you are quiet.<br>
+  **Done when:** A month with no posts still brought sales.
+
+- [ ] **Past buyers have something more to buy.** ![high]
+
+  **How:** Ask buyers what they needed next. Build that as a second product or a bigger version.<br>
+  **Done when:** A past buyer has bought it.
+
+- [ ] **Others sell it for a share.** ![medium]
+
+  **How:** Turn on affiliates in your store and publish a page with the share and the rules.<br>
+  **Done when:** An affiliate has brought a sale.
+
 - [ ] **Buyers hear about updates without asking.** ![medium]
+
+  **How:** Email all buyers when a new version is out, with the download link.<br>
+  **Done when:** Your last update went to every buyer.
 
 <br>
 
