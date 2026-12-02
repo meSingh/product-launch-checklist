@@ -1,65 +1,107 @@
-# Paid web app
+<h1 align="center">Paid web app</h1>
 
-Part of the [Product Launch Checklist by dev.express](../README.md). The stages and what each one counts are explained there.
+<p align="center"><a href="../README.md">⬅ Product Launch Checklist</a></p>
 
-Each line is marked **Agent** when it can be read from outside, so your AI agent can look for itself, or **You** when only you know the answer.
+<p id="stages" align="center">
+  <a href="../README.md#paid-web-app">Grind to Shipped</a> •
+  <a href="#shipped-to-first">Shipped to First</a> •
+  <a href="#first-to-ramen">First to Ramen</a> •
+  <a href="#ramen-to-freedom">Ramen to Freedom</a> •
+  <a href="#freedom-to-made-it">Freedom to Made it</a> •
+  <a href="#made-it-to-s-tier">Made it to S-tier</a>
+</p>
 
-## Grind to Shipped
+A paid web app counts money a month. Grind to Shipped is on the [main page](../README.md#grind-to-shipped-every-product), together with the basics every product needs.
 
-The goal: it is live and a stranger can pay for it.
-
-- [ ] Say what it does and who it is for in one sentence. If you cannot, cut features until you can. **You**
-- [ ] Put it on your own domain and pass the list in [shipped.md](../shipped.md). **Agent**
-- [ ] A stranger can sign up and get to the product without you doing anything by hand. **You**
-- [ ] The pricing page shows a price. **Agent**
-- [ ] The pay button reaches a live payment page, not a test one. **Agent**
-- [ ] A privacy page, terms and a way to reach you are linked from the home page. **Agent**
-- [ ] Pick a date to ship and tell one person. **You**
+---
 
 ## Shipped to First
 
-The goal: one person you do not know pays.
+![Goal](https://img.shields.io/badge/goal-one%20stranger%20pays-ff7a1a?style=flat-square)
 
-- [ ] Write down 20 people who have the problem, by name, and message them one at a time. **You**
-- [ ] The first screen of the home page says what it does and who it is for. **Agent**
-- [ ] Analytics are on, so you can see who came and who signed up. **Agent**
-- [ ] Add the site to Google Search Console and Bing Webmaster Tools and send the sitemap. **You**
-- [ ] Post it in three places where those people already are, written as a person and not as an advert. **You**
-- [ ] Talk to every person who signs up, and watch three of them use it. **You**
-- [ ] A stranger pays. **You**
+- [ ] **Twenty people, by name:** ![high] Write down 20 people who have the problem you solve and message each one yourself. Not a mass email. Ask about their problem before you mention the product.
+    > Look in the communities where they already talk about the problem: subreddits, Discord servers, Slack groups, forum threads, replies under posts in your niche.
 
-## First to Ramen ($1k a month)
+- [ ] **The first screen says it all:** ![high] Someone landing on the home page knows within five seconds what it does and who it is for. Show the page to a friend for five seconds, close it and ask them.
 
-The goal: it keeps happening without you pushing each sale.
+- [ ] **Analytics and a sign-up event:** ![high] You can see visitors, where they came from and how many signed up. Track the sign-up as its own event so you can see the drop between visiting and signing up.
+    * 🛠 [Plausible](https://plausible.io) · [PostHog](https://posthog.com) · [Umami](https://umami.is)
 
-- [ ] Ten paying customers who are not friends. **You**
-- [ ] For each customer, know where they came from. Find the one place that brings the most and do more there. **You**
-- [ ] Ask each customer why they bought and put their words on the home page. **You**
-- [ ] A page for each thing people search for: each use, and each product you get compared with. **Agent**
-- [ ] A public page of changes, added to at least once a month. **Agent**
-- [ ] When someone cancels, you learn why. **You**
-- [ ] Sign-up and receipt emails land in the inbox, not in spam. **You**
+- [ ] **Search engines know you exist:** ![medium] The site is in Google Search Console and Bing Webmaster Tools with the sitemap submitted. See the [main list](../README.md#getting-found-by-search).
 
-## Ramen to Freedom ($10k a month)
+- [ ] **Post where those people are:** ![high] Three places where your twenty people already spend time. Write as a person, say what you built and why, and ask for feedback. Posts that read like an advert get removed.
 
-The goal: it can replace the day job.
+- [ ] **Talk to everyone who signs up:** ![high] Email each new user yourself in the first day. Ask what made them sign up and what they hoped it would do. Watch three of them use it on a call without helping.
 
-- [ ] One way of getting customers that you can describe in numbers: this many visitors, this many trials, this many paid. **You**
-- [ ] You know how many customers leave each month, and it is under 5 in 100. **You**
-- [ ] The pricing page offers a yearly plan. **Agent**
-- [ ] Help pages answer the questions you get most, so support does not live in your head. **Agent**
-- [ ] Something tells you when the site is down, errors reach you and a backup has been restored once. **You**
-- [ ] A second way of getting customers is started. **You**
+- [ ] **A stranger pays:** ![high] Someone you have never met pays with a real card. That is First.
 
-## Freedom to Made it ($30k a month)
+**[⬆ back to top](#stages)**
 
-- [ ] Someone other than you handles support or ships code. **You**
-- [ ] No single customer is more than a tenth of the income. **You**
-- [ ] Two ways of getting customers each bring some every month. **You**
-- [ ] You have taken a week off and nothing broke. **You**
+## First to Ramen
 
-## Made it to S-tier ($100k a month)
+![Goal](https://img.shields.io/badge/goal-%241k%20a%20month-ff7a1a?style=flat-square)
 
-- [ ] The product has a name people search for directly. **You**
-- [ ] Work that used to need you has an owner who is not you. **You**
-- [ ] Customers bring other customers, and you can show it in numbers. **You**
+It keeps happening without you pushing every sale.
+
+- [ ] **Ten customers who are not friends:** ![high] Friends pay to be kind. Strangers pay because it works.
+
+- [ ] **Know where each customer came from:** ![high] Ask on sign-up ("How did you hear about us?") and check your analytics. Find the one place that brings the most and do more there before trying anything new.
+
+- [ ] **Their words on your page:** ![high] Ask each customer why they bought. Put their exact words on the home page, with their name and photo if they agree. Your own description of the product will never be as convincing.
+
+- [ ] **A page for every search:** ![medium] One page for each job people use it for ("invoice generator for freelancers") and one for each product you get compared with ("Your product vs Other product"). These pages bring people who are already looking.
+
+- [ ] **A public changelog:** ![medium] A page of what changed, added to at least once a month. It shows visitors the product is alive and gives you something to post.
+    * 🛠 [Keep a Changelog](https://keepachangelog.com)
+
+- [ ] **Learn why people cancel:** ![high] One required question on the cancel screen, or an email from you the same day. The answers tell you what to fix next.
+
+- [ ] **Mail lands in the inbox:** ![high] Sign-up and receipt emails reach the inbox at Gmail and Outlook. See [Mail and trust](../README.md#mail-and-trust).
+
+**[⬆ back to top](#stages)**
+
+## Ramen to Freedom
+
+![Goal](https://img.shields.io/badge/goal-%2410k%20a%20month-ff7a1a?style=flat-square)
+
+It can replace the day job.
+
+- [ ] **One channel you can describe in numbers:** ![high] "This many visitors, this many trials, this many paid." When you know the numbers you know what more traffic is worth.
+
+- [ ] **Churn under 5 in 100:** ![high] Fewer than 5 of every 100 customers leave each month. Above that, new customers only replace the ones walking out.
+    * 🛠 Stripe's own dashboard shows it, or [Baremetrics](https://baremetrics.com) · [ChartMogul](https://chartmogul.com)
+
+- [ ] **A yearly plan:** ![medium] Offer one at roughly two months free. It brings cash forward and keeps customers longer.
+
+- [ ] **Help pages for the common questions:** ![medium] Every question you have answered three times gets a page. Support stops living in your head.
+
+- [ ] **Up, monitored and backed up:** ![high] Something tells you when the site is down, errors reach you and a backup has been restored at least once. See [Knowing what happens after](../README.md#knowing-what-happens-after).
+
+- [ ] **A second channel started:** ![medium] Content, partners, ads, an affiliate scheme or a free tool. Start it before the first one slows down.
+
+**[⬆ back to top](#stages)**
+
+## Freedom to Made it
+
+![Goal](https://img.shields.io/badge/goal-%2430k%20a%20month-ff7a1a?style=flat-square)
+
+- [ ] **Someone else handles support or ships code:** ![high] A first hire or a regular contractor. The business should not stop when you are ill.
+- [ ] **No customer is more than a tenth:** ![high] Losing any single customer would not sink you.
+- [ ] **Two channels bring customers every month:** ![high] Not one channel with occasional luck from another.
+- [ ] **A week off and nothing broke:** ![medium] Take it. Whatever broke is your next job.
+
+**[⬆ back to top](#stages)**
+
+## Made it to S-tier
+
+![Goal](https://img.shields.io/badge/goal-%24100k%20a%20month-ff7a1a?style=flat-square)
+
+- [ ] **People search for you by name:** ![high] Branded searches show up in Search Console and keep growing.
+- [ ] **Work that needed you has an owner:** ![high] Sales, support, product and hiring each have someone who is not you.
+- [ ] **Customers bring customers:** ![high] Referrals or invites, and you can show it in numbers.
+
+**[⬆ back to top](#stages)**
+
+[low]: ../images/low.svg
+[medium]: ../images/medium.svg
+[high]: ../images/high.svg

@@ -1,64 +1,114 @@
-# Open source project
+<h1 align="center">Open source project</h1>
 
-Part of the [Product Launch Checklist by dev.express](../README.md). The stages and what each one counts are explained there.
+<p align="center"><a href="../README.md">⬅ Product Launch Checklist</a></p>
 
-Each line is marked **Agent** when it can be read from outside, so your AI agent can look for itself, or **You** when only you know the answer.
+<p id="stages" align="center">
+  <a href="../README.md#open-source-project">Grind to Shipped</a> •
+  <a href="#shipped-to-first">Shipped to First</a> •
+  <a href="#first-to-ramen">First to Ramen</a> •
+  <a href="#ramen-to-freedom">Ramen to Freedom</a> •
+  <a href="#freedom-to-made-it">Freedom to Made it</a> •
+  <a href="#made-it-to-s-tier">Made it to S-tier</a>
+</p>
 
-Nearly every line here can be read on GitHub, so your agent can do most of the looking.
+An open source project counts GitHub stars. Grind to Shipped is on the [main page](../README.md#open-source-project). If the project has a website, the [basics every product needs](../README.md#grind-to-shipped-every-product) apply to it too.
 
-## Grind to Shipped
-
-The goal: a stranger can install it and see it work.
-
-- [ ] The top of the README says what it is, gives one command to install it and shows a small working example. **Agent**
-- [ ] A licence file. **Agent**
-- [ ] A tagged release, or the package published where people get it. **Agent**
-- [ ] The repo has a description, topics and its own share image. **Agent**
-- [ ] A screenshot or short recording in the README. **Agent**
-- [ ] Following the README on a clean machine works. **Agent**
+---
 
 ## Shipped to First
 
-The goal: one person you do not know stars it, opens an issue or sends a change.
+![Goal](https://img.shields.io/badge/goal-a%20stranger%20stars%2C%20files%20an%20issue%20or%20sends%20a%20PR-ff7a1a?style=flat-square)
 
-- [ ] Post it where its users are: Show HN, the right subreddit, the right community. One place at a time. **You**
-- [ ] Issues are open, there is a contributing guide and a few issues are labelled as good to start with. **Agent**
-- [ ] Every issue gets an answer within two days. **Agent**
-- [ ] Send it to the lists and directories for its field. **You**
-- [ ] A stranger stars it, opens an issue or sends a change. **Agent**
+- [ ] **Post it where its users are:** ![high] Show HN, the subreddit for your language or framework, the Discord or forum of the tool it plugs into. One place at a time, so you can answer every comment.
+    * 📖 [Show HN guidelines](https://news.ycombinator.com/showhn.html)
 
-## First to Ramen (1,000 stars)
+- [ ] **Open the door to contributors:** ![high] Issues are switched on, there is a `CONTRIBUTING.md` and a few issues carry the `good first issue` label. GitHub surfaces those labels to people looking for something to work on.
+    * 📖 [GitHub: encouraging helpful contributions](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions)
 
-The goal: people find it and use it without you telling each one.
+- [ ] **Answer every issue within two days:** ![high] Even a "thanks, looking at this" keeps people around. A slow first reply is how projects lose first-time contributors.
 
-- [ ] Docs with real examples, in the README or on a site. **Agent**
-- [ ] Releases come out regularly and each says what changed. **Agent**
-- [ ] Write the story once: why you built it and how it works. **You**
-- [ ] The first change from an outside contributor is merged. **Agent**
-- [ ] Other public projects depend on it. **Agent**
-- [ ] Users have a place to talk: Discussions or a chat. **Agent**
+- [ ] **Get on the lists for its field:** ![medium] The awesome lists and registries people browse when choosing tools. Read each list's contributing rules first.
+    * 🛠 [awesome lists index](https://github.com/sindresorhus/awesome)
 
-## Ramen to Freedom (10,000 stars)
+- [ ] **A stranger stars it, files an issue or sends a PR:** ![high] That is First.
 
-The goal: the project no longer rests on one person.
+**[⬆ back to top](#stages)**
 
-- [ ] A second person can merge. **Agent**
-- [ ] A contributing guide, a code of conduct and a short note on how decisions get made. **Agent**
-- [ ] Tests run by themselves on every proposed change. **Agent**
-- [ ] Over the last 90 days, at least 3 in 10 merged changes came from people other than the founder. **Agent**
-- [ ] A 1.0 release that says what will stay stable. **Agent**
-- [ ] A security policy that says how to report a problem. **Agent**
-- [ ] A way to fund it is switched on. **Agent**
+## First to Ramen
 
-## Freedom to Made it (30,000 stars)
+![Goal](https://img.shields.io/badge/goal-1%2C000%20stars-ff7a1a?style=flat-square)
 
-- [ ] Releases go out without the founder doing them. **Agent**
-- [ ] People from more than one company contribute regularly. **Agent**
-- [ ] Security reports are handled to a stated timeline. **You**
-- [ ] Someone is paid to work on it, by sponsors or an employer. **You**
+People find it and use it without you telling each one.
 
-## Made it to S-tier (75,000 stars)
+- [ ] **Docs with real examples:** ![high] In the README or on a docs site. Every option and command has an example that runs.
+    * 🛠 [Docusaurus](https://docusaurus.io) · [Starlight](https://starlight.astro.build) · [VitePress](https://vitepress.dev)
 
-- [ ] The project has a home that would outlast any one person: a foundation, a company or a written plan. **You**
-- [ ] Other well-known projects are built on it. **Agent**
-- [ ] Older versions keep getting fixes for a stated time. **Agent**
+- [ ] **Regular releases with notes:** ![high] Each release says what changed and what to do when upgrading. GitHub can draft the notes from merged PRs.
+    * 📖 [GitHub: automatically generated release notes](https://docs.github.com/en/repositories/releasing-projects-on-github/automatically-generated-release-notes)
+
+- [ ] **Write the story once:** ![medium] Why you built it and how it works, as a post on your blog or dev.to. It gets shared far more than the repo link alone.
+
+- [ ] **First outside contribution merged:** ![high] Thank the contributor in the release notes.
+
+- [ ] **Other projects depend on it:** ![medium] The "Used by" count on the repo page shows it.
+
+- [ ] **A place to talk:** ![medium] GitHub Discussions or a chat server, so questions stop landing in issues.
+
+**[⬆ back to top](#stages)**
+
+## Ramen to Freedom
+
+![Goal](https://img.shields.io/badge/goal-10%2C000%20stars-ff7a1a?style=flat-square)
+
+The project no longer rests on one person.
+
+- [ ] **A second person can merge:** ![high] Give a regular contributor maintainer rights.
+- [ ] **Community files in place:** ![high] `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md` and a short note on how decisions get made. The repo's Community Standards page shows what is missing.
+    * 📖 [Contributor Covenant](https://www.contributor-covenant.org)
+- [ ] **Tests run on every pull request:** ![high]
+
+    ```yaml
+    # .github/workflows/test.yml
+    on: [pull_request]
+    jobs:
+      test:
+        runs-on: ubuntu-latest
+        steps:
+          - uses: actions/checkout@v4
+          - run: npm ci && npm test
+    ```
+
+- [ ] **At least 3 in 10 merged PRs from others:** ![medium] Over the last 90 days.
+- [ ] **A 1.0 release:** ![high] With a clear statement of what stays stable.
+    * 📖 [Semantic Versioning](https://semver.org)
+- [ ] **A security policy:** ![high] A `SECURITY.md` that says how to report a problem privately. Turn on private vulnerability reporting in the repo settings.
+- [ ] **Funding switched on:** ![medium] GitHub Sponsors or Open Collective, linked from a `FUNDING.yml`.
+    * 🛠 [GitHub Sponsors](https://github.com/sponsors) · [Open Collective](https://opencollective.com)
+
+**[⬆ back to top](#stages)**
+
+## Freedom to Made it
+
+![Goal](https://img.shields.io/badge/goal-30%2C000%20stars-ff7a1a?style=flat-square)
+
+- [ ] **Releases go out without the founder:** ![high]
+- [ ] **Contributors from more than one company:** ![high] Regularly, not once.
+- [ ] **Security reports handled on a stated timeline:** ![high] Written in `SECURITY.md`.
+- [ ] **Someone is paid to work on it:** ![medium] By sponsors or an employer.
+
+**[⬆ back to top](#stages)**
+
+## Made it to S-tier
+
+![Goal](https://img.shields.io/badge/goal-75%2C000%20stars-ff7a1a?style=flat-square)
+
+- [ ] **A home that outlasts any one person:** ![high] A foundation, a company or a written succession plan.
+    * 📖 [OpenJS Foundation](https://openjsf.org) · [Linux Foundation](https://www.linuxfoundation.org)
+- [ ] **Well-known projects build on it:** ![high]
+- [ ] **Older versions get fixes for a stated time:** ![medium] A published support policy.
+
+**[⬆ back to top](#stages)**
+
+[low]: ../images/low.svg
+[medium]: ../images/medium.svg
+[high]: ../images/high.svg

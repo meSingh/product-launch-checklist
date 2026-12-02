@@ -1,51 +1,72 @@
-# Tool for developers
+<h1 align="center">Tool for developers</h1>
 
-Part of the [Product Launch Checklist by dev.express](../README.md). The stages and what each one counts are explained there.
+<p align="center"><a href="../README.md">⬅ Product Launch Checklist</a></p>
 
-Each line is marked **Agent** when it can be read from outside, so your AI agent can look for itself, or **You** when only you know the answer.
+<p id="stages" align="center">
+  <a href="../README.md#tool-for-developers">Grind to Shipped</a> •
+  <a href="#shipped-to-first">Shipped to First</a> •
+  <a href="#first-to-ramen">First to Ramen</a> •
+  <a href="#ramen-to-freedom">Ramen to Freedom</a> •
+  <a href="#freedom-and-beyond">Freedom and beyond</a>
+</p>
 
-Counts downloads a month. If it charges, it counts money and follows the [paid web app](paid-web-app.md) from First on. If it is open source, the [open source list](open-source.md) applies too; use this one for what is particular to tools.
+A package, a CLI, an API or an MCP server. It counts downloads a month. If it is open source, the [open source project](open-source.md) items apply as well. If it charges, use these lists for the tool itself and the [paid web app](paid-web-app.md) lists for selling it. Grind to Shipped is on the [main page](../README.md#tool-for-developers).
 
-## Grind to Shipped
-
-The goal: a developer can go from nothing to a working call in five minutes.
-
-- [ ] Say what it does in one sentence, for a developer who has never heard of it. **You**
-- [ ] It is published where developers get it: npm, PyPI, a container registry or a public address for an API or MCP server. **Agent**
-- [ ] A quickstart with one install command and one example that runs as written. **Agent**
-- [ ] Following the quickstart on a clean machine works. **Agent**
-- [ ] A version number, and a note on what may still change. **Agent**
-- [ ] A licence, or terms for an API. **Agent**
-- [ ] Errors say what went wrong and what to do. **You**
+---
 
 ## Shipped to First
 
-The goal: one developer you do not know uses it for real.
+![Goal](https://img.shields.io/badge/goal-one%20stranger%20uses%20it%20for%20real-ff7a1a?style=flat-square)
 
-- [ ] Docs for every public command or call, each with an example. **Agent**
-- [ ] A page written for agents: what the tool does, how to sign in and the main calls. **Agent**
-- [ ] Post it where its users are, with a real example of something built with it. **You**
-- [ ] Add it to the lists and registries for its field. **You**
-- [ ] A place to report problems, and an answer within two days. **Agent**
-- [ ] A developer you do not know uses it. **Agent**
+- [ ] **Docs for every command or call:** ![high] Each with an example that runs as written.
 
-## First to Ramen (1,000 downloads a month)
+- [ ] **A page for agents:** ![high] What the tool does, how to sign in and the main calls, on one page an agent can read. More and more developers try tools through their agent first.
+    * 📖 [llmstxt.org](https://llmstxt.org)
+    * 📖 [Model Context Protocol](https://modelcontextprotocol.io)
 
-- [ ] Three examples of real things built with it, in the docs. **Agent**
-- [ ] Releases come out regularly and each says what changed. **Agent**
-- [ ] A guide for the most common job people use it for. **Agent**
-- [ ] Other public projects depend on it. **Agent**
-- [ ] Breaking changes are announced before they land. **Agent**
+- [ ] **Post it with a real example:** ![high] Where its users are, showing something actually built with it. A GIF or short recording of the terminal works well.
+    * 🛠 [VHS](https://github.com/charmbracelet/vhs) records terminal GIFs from a script
 
-## Ramen to Freedom (10,000 downloads a month)
+- [ ] **Get on the lists and registries:** ![medium] The awesome lists for its language and field, and the MCP registry for an MCP server.
 
-- [ ] A 1.0 release that says what will stay stable. **Agent**
-- [ ] Tests run by themselves on every change. **Agent**
-- [ ] A security policy. **Agent**
-- [ ] A guide for moving from each older version. **Agent**
-- [ ] A second person can release it. **Agent**
-- [ ] For an API or hosted tool: a public status page. **Agent**
+- [ ] **A place to report problems:** ![high] With an answer within two days.
+
+- [ ] **A developer you do not know uses it:** ![high] That is First.
+
+**[⬆ back to top](#stages)**
+
+## First to Ramen
+
+![Goal](https://img.shields.io/badge/goal-1%2C000%20downloads%20a%20month-ff7a1a?style=flat-square)
+
+- [ ] **Three real examples in the docs:** ![high] Things people actually built, linked from the docs.
+- [ ] **Regular releases with notes:** ![high]
+    * 🛠 [Changesets](https://github.com/changesets/changesets) · [release-please](https://github.com/googleapis/release-please)
+- [ ] **A guide for the most common job:** ![high] The one task most people install it for, start to finish.
+- [ ] **Other projects depend on it:** ![medium]
+- [ ] **Breaking changes announced before they land:** ![high] A deprecation warning in one release, the change in the next.
+
+**[⬆ back to top](#stages)**
+
+## Ramen to Freedom
+
+![Goal](https://img.shields.io/badge/goal-10%2C000%20downloads%20a%20month-ff7a1a?style=flat-square)
+
+- [ ] **A 1.0 that says what stays stable:** ![high]
+    * 📖 [Semantic Versioning](https://semver.org)
+- [ ] **Tests on every change:** ![high]
+- [ ] **A security policy:** ![high] `SECURITY.md` with a private way to report.
+- [ ] **Upgrade guides:** ![medium] One for moving from each older major version.
+- [ ] **A second person can release it:** ![high]
+- [ ] **A status page for an API or hosted tool:** ![medium]
+    * 🛠 [Better Stack](https://betterstack.com) · [Instatus](https://instatus.com)
+
+**[⬆ back to top](#stages)**
 
 ## Freedom and beyond
 
-The same lines as the [open source project](open-source.md) from Freedom on, or as the [paid web app](paid-web-app.md) if it charges.
+Follow the [open source project](open-source.md#freedom-to-made-it) from Freedom on, or the [paid web app](paid-web-app.md#freedom-to-made-it) if it charges.
+
+[low]: ../images/low.svg
+[medium]: ../images/medium.svg
+[high]: ../images/high.svg
