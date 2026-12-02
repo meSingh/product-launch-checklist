@@ -1,10 +1,6 @@
 <p align="center"><a href="../README.md"><img src="../images/banner.svg" alt="Product Launch Checklist by dev.express" width="100%"></a></p>
 
-# 📦 One-time product
-
-> **People pay once and download it.**<br>
-> A template, a starter kit, a UI kit, a course, an ebook.<br>
-> You measure it in money each month, averaged over three months.
+<p align="center"><img src="../images/kinds/one-time-product.svg" width="100%" alt="One-time product: people pay once and download it. A template, a starter kit, a UI kit, a course, an ebook. You measure it in money each month."></p>
 
 <p>
   <a href="../README.md#is-your-product-ready-for-people"><img src="../images/stages/1-grind.svg" width="13%" alt="1 Grind"></a>
@@ -16,7 +12,7 @@
   <a href="#step-5-and-beyond"><img src="../images/stages/7-s-tier.svg" width="13%" alt="7 S-tier"></a>
 </p>
 
-Not on sale yet? Start with [Is your product ready for people?](../README.md#is-your-product-ready-for-people) and the [one-time product basics](../README.md#-one-time-product).
+Not on sale yet? Start with [Is your product ready for people?](../README.md#is-your-product-ready-for-people) and the [one-time product basics](../README.md#one-time-product).
 
 ![high] Do it first &nbsp;&nbsp; ![medium] Do it soon after &nbsp;&nbsp; ![low] Nice to have
 

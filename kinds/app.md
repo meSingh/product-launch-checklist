@@ -1,10 +1,6 @@
 <p align="center"><a href="../README.md"><img src="../images/banner.svg" alt="Product Launch Checklist by dev.express" width="100%"></a></p>
 
-# 📱 App people install
-
-> **People download it onto their phone, computer or browser.**<br>
-> An iPhone or Android app, a Mac or Windows app, a browser extension.<br>
-> You measure it in users or installs, or money if it is paid.
+<p align="center"><img src="../images/kinds/app.svg" width="100%" alt="App people install: people download it onto their phone, computer or browser. An iPhone or Android app, a Mac or Windows app, a browser extension. You measure it in users or installs, or money if it is paid."></p>
 
 <p>
   <a href="../README.md#is-your-product-ready-for-people"><img src="../images/stages/1-grind.svg" width="13%" alt="1 Grind"></a>
@@ -16,7 +12,7 @@
   <a href="#step-5-and-beyond"><img src="../images/stages/7-s-tier.svg" width="13%" alt="7 S-tier"></a>
 </p>
 
-Not in people's hands yet? Start with the [app basics](../README.md#-app-people-install).
+Not in people's hands yet? Start with the [app basics](../README.md#app-people-install).
 
 ![high] Do it first &nbsp;&nbsp; ![medium] Do it soon after &nbsp;&nbsp; ![low] Nice to have
 

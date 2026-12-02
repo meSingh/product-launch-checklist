@@ -1,10 +1,6 @@
 <p align="center"><a href="../README.md"><img src="../images/banner.svg" alt="Product Launch Checklist by dev.express" width="100%"></a></p>
 
-# 🧰 Tool for developers
-
-> **Other developers build with it.**<br>
-> An npm or PyPI package, a CLI, an API, an MCP server.<br>
-> You measure it in downloads each month.
+<p align="center"><img src="../images/kinds/developer-tool.svg" width="100%" alt="Tool for developers: other developers build with it. An npm or PyPI package, a CLI, an API, an MCP server. You measure it in downloads each month."></p>
 
 <p>
   <a href="../README.md#is-your-product-ready-for-people"><img src="../images/stages/1-grind.svg" width="13%" alt="1 Grind"></a>
@@ -16,7 +12,7 @@
   <a href="#step-5-and-beyond"><img src="../images/stages/7-s-tier.svg" width="13%" alt="7 S-tier"></a>
 </p>
 
-Not published yet? Start with the [developer tool basics](../README.md#-tool-for-developers). If it is open source, the [open source project](open-source.md) list applies too. If you charge for it, use the [paid web app](paid-web-app.md) list for selling it.
+Not published yet? Start with the [developer tool basics](../README.md#tool-for-developers). If it is open source, the [open source project](open-source.md) list applies too. If you charge for it, use the [paid web app](paid-web-app.md) list for selling it.
 
 ![high] Do it first &nbsp;&nbsp; ![medium] Do it soon after &nbsp;&nbsp; ![low] Nice to have
 

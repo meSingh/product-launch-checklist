@@ -317,11 +317,9 @@ Each kind of product has a few more things to get right before launch, and its o
 
 <br>
 
-### 💳 Paid web app
+<a name="paid-web-app"></a>
 
-> **People pay you every month to use it in their browser.**<br>
-> A scheduling tool, an invoicing app, an analytics dashboard, an AI writing tool.<br>
-> You measure it in money each month.
+<p align="center"><a href="kinds/paid-web-app.md"><img src="images/kinds/paid-web-app.svg" width="100%" alt="Paid web app: people pay you every month to use it in their browser. A scheduling tool, an invoicing app, an analytics dashboard, an AI writing tool. You measure it in money each month."></a></p>
 
 - [ ] **You can say what it does and who it is for in one sentence.** ![high]<br>
   If you cannot, cut features until you can.
@@ -333,15 +331,20 @@ Each kind of product has a few more things to get right before launch, and its o
   It opens a live checkout, not a test one.
 - [ ] **You picked a launch date and told someone.** ![medium]
 
-**Your next step:** [2 › 3 First](kinds/paid-web-app.md#step-2-to-3-shipped-to-first) · [3 › 4 Ramen](kinds/paid-web-app.md#step-3-to-4-first-to-ramen) · [4 › 5 Freedom](kinds/paid-web-app.md#step-4-to-5-ramen-to-freedom) · [5 › 6 Made it](kinds/paid-web-app.md#step-5-to-6-freedom-to-made-it) · [6 › 7 S-tier](kinds/paid-web-app.md#step-6-to-7-made-it-to-s-tier)
+<p>
+  <img src="images/next/label.svg" width="15%" alt="Your next step">
+  <a href="kinds/paid-web-app.md#step-2-to-3-shipped-to-first"><img src="images/next/to-first.svg" width="15%" alt="Step 3: First"></a>
+  <a href="kinds/paid-web-app.md#step-3-to-4-first-to-ramen"><img src="images/next/to-ramen.svg" width="15%" alt="Step 4: Ramen"></a>
+  <a href="kinds/paid-web-app.md#step-4-to-5-ramen-to-freedom"><img src="images/next/to-freedom.svg" width="15%" alt="Step 5: Freedom"></a>
+  <a href="kinds/paid-web-app.md#step-5-to-6-freedom-to-made-it"><img src="images/next/to-made-it.svg" width="15%" alt="Step 6: Made it"></a>
+  <a href="kinds/paid-web-app.md#step-6-to-7-made-it-to-s-tier"><img src="images/next/to-s-tier.svg" width="15%" alt="Step 7: S-tier"></a>
+</p>
 
 <br>
 
-### 🐙 Open source project
+<a name="open-source-project"></a>
 
-> **Your code is public on GitHub and anyone can use it.**<br>
-> A library, a framework, a self-hosted app, a CLI.<br>
-> You measure it in GitHub stars.
+<p align="center"><a href="kinds/open-source.md"><img src="images/kinds/open-source.svg" width="100%" alt="Open source project: your code is public on GitHub and anyone can use it. A library, a framework, a self-hosted app, a CLI. You measure it in GitHub stars."></a></p>
 
 - [ ] **The top of your README says what it is and shows it working.** ![high]<br>
   One install command and a small example that runs.
@@ -357,15 +360,20 @@ Each kind of product has a few more things to get right before launch, and its o
 - [ ] **Your README works on a fresh machine.** ![high]<br>
   Follow it yourself in a clean container.
 
-**Your next step:** [2 › 3 First](kinds/open-source.md#step-2-to-3-shipped-to-first) · [3 › 4 Ramen](kinds/open-source.md#step-3-to-4-first-to-ramen) · [4 › 5 Freedom](kinds/open-source.md#step-4-to-5-ramen-to-freedom) · [5 › 6 Made it](kinds/open-source.md#step-5-to-6-freedom-to-made-it) · [6 › 7 S-tier](kinds/open-source.md#step-6-to-7-made-it-to-s-tier)
+<p>
+  <img src="images/next/label.svg" width="15%" alt="Your next step">
+  <a href="kinds/open-source.md#step-2-to-3-shipped-to-first"><img src="images/next/to-first.svg" width="15%" alt="Step 3: First"></a>
+  <a href="kinds/open-source.md#step-3-to-4-first-to-ramen"><img src="images/next/to-ramen.svg" width="15%" alt="Step 4: Ramen"></a>
+  <a href="kinds/open-source.md#step-4-to-5-ramen-to-freedom"><img src="images/next/to-freedom.svg" width="15%" alt="Step 5: Freedom"></a>
+  <a href="kinds/open-source.md#step-5-to-6-freedom-to-made-it"><img src="images/next/to-made-it.svg" width="15%" alt="Step 6: Made it"></a>
+  <a href="kinds/open-source.md#step-6-to-7-made-it-to-s-tier"><img src="images/next/to-s-tier.svg" width="15%" alt="Step 7: S-tier"></a>
+</p>
 
 <br>
 
-### 📦 One-time product
+<a name="one-time-product"></a>
 
-> **People pay once and download it.**<br>
-> A template, a starter kit, a UI kit, a course, an ebook.<br>
-> You measure it in money each month.
+<p align="center"><a href="kinds/one-time-product.md"><img src="images/kinds/one-time-product.svg" width="100%" alt="One-time product: people pay once and download it. A template, a starter kit, a UI kit, a course, an ebook. You measure it in money each month."></a></p>
 
 - [ ] **You can say what the buyer ends up with in one sentence.** ![high]
 - [ ] **Your page shows what is inside.** ![high]<br>
@@ -376,15 +384,18 @@ Each kind of product has a few more things to get right before launch, and its o
   🛠 [Lemon Squeezy](https://www.lemonsqueezy.com) · [Gumroad](https://gumroad.com) · [Paddle](https://www.paddle.com)
 - [ ] **Your refund terms are next to the price.** ![medium]
 
-**Your next step:** [2 › 3 First](kinds/one-time-product.md#step-2-to-3-shipped-to-first) · [3 › 4 Ramen](kinds/one-time-product.md#step-3-to-4-first-to-ramen) · [4 › 5 Freedom](kinds/one-time-product.md#step-4-to-5-ramen-to-freedom)
+<p>
+  <img src="images/next/label.svg" width="15%" alt="Your next step">
+  <a href="kinds/one-time-product.md#step-2-to-3-shipped-to-first"><img src="images/next/to-first.svg" width="15%" alt="Step 3: First"></a>
+  <a href="kinds/one-time-product.md#step-3-to-4-first-to-ramen"><img src="images/next/to-ramen.svg" width="15%" alt="Step 4: Ramen"></a>
+  <a href="kinds/one-time-product.md#step-4-to-5-ramen-to-freedom"><img src="images/next/to-freedom.svg" width="15%" alt="Step 5: Freedom"></a>
+</p>
 
 <br>
 
-### 📱 App people install
+<a name="app-people-install"></a>
 
-> **People download it onto their phone, computer or browser.**<br>
-> An iPhone or Android app, a Mac or Windows app, a browser extension.<br>
-> You measure it in users or installs, or money if it is paid.
+<p align="center"><a href="kinds/app.md"><img src="images/kinds/app.svg" width="100%" alt="App people install: people download it onto their phone, computer or browser. An iPhone or Android app, a Mac or Windows app, a browser extension. You measure it in users or installs, or money if it is paid."></a></p>
 
 - [ ] **It installs without warnings.** ![high]<br>
   It is in the store, or a download that opens cleanly. On a Mac that means signed and notarised.
@@ -396,15 +407,18 @@ Each kind of product has a few more things to get right before launch, and its o
   Stores reject apps without it.
 - [ ] **If it is paid, a stranger can buy it.** ![high]
 
-**Your next step:** [2 › 3 First](kinds/app.md#step-2-to-3-shipped-to-first) · [3 › 4 Ramen](kinds/app.md#step-3-to-4-first-to-ramen) · [4 › 5 Freedom](kinds/app.md#step-4-to-5-ramen-to-freedom)
+<p>
+  <img src="images/next/label.svg" width="15%" alt="Your next step">
+  <a href="kinds/app.md#step-2-to-3-shipped-to-first"><img src="images/next/to-first.svg" width="15%" alt="Step 3: First"></a>
+  <a href="kinds/app.md#step-3-to-4-first-to-ramen"><img src="images/next/to-ramen.svg" width="15%" alt="Step 4: Ramen"></a>
+  <a href="kinds/app.md#step-4-to-5-ramen-to-freedom"><img src="images/next/to-freedom.svg" width="15%" alt="Step 5: Freedom"></a>
+</p>
 
 <br>
 
-### 🧰 Tool for developers
+<a name="tool-for-developers"></a>
 
-> **Other developers build with it.**<br>
-> An npm or PyPI package, a CLI, an API, an MCP server.<br>
-> You measure it in downloads each month.
+<p align="center"><a href="kinds/developer-tool.md"><img src="images/kinds/developer-tool.svg" width="100%" alt="Tool for developers: other developers build with it. An npm or PyPI package, a CLI, an API, an MCP server. You measure it in downloads each month."></a></p>
 
 - [ ] **Developers can get it where they usually look.** ![high]<br>
   npm, PyPI, a container registry, or a public address for an API or MCP server.
@@ -421,7 +435,12 @@ Each kind of product has a few more things to get right before launch, and its o
 - [ ] **It has a licence or API terms.** ![high]
 - [ ] **Errors say what went wrong and what to do.** ![medium]
 
-**Your next step:** [2 › 3 First](kinds/developer-tool.md#step-2-to-3-shipped-to-first) · [3 › 4 Ramen](kinds/developer-tool.md#step-3-to-4-first-to-ramen) · [4 › 5 Freedom](kinds/developer-tool.md#step-4-to-5-ramen-to-freedom)
+<p>
+  <img src="images/next/label.svg" width="15%" alt="Your next step">
+  <a href="kinds/developer-tool.md#step-2-to-3-shipped-to-first"><img src="images/next/to-first.svg" width="15%" alt="Step 3: First"></a>
+  <a href="kinds/developer-tool.md#step-3-to-4-first-to-ramen"><img src="images/next/to-ramen.svg" width="15%" alt="Step 4: Ramen"></a>
+  <a href="kinds/developer-tool.md#step-4-to-5-ramen-to-freedom"><img src="images/next/to-freedom.svg" width="15%" alt="Step 5: Freedom"></a>
+</p>
 
 <br>
 

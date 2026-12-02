@@ -1,10 +1,6 @@
 <p align="center"><a href="../README.md"><img src="../images/banner.svg" alt="Product Launch Checklist by dev.express" width="100%"></a></p>
 
-# 💳 Paid web app
-
-> **People pay you every month to use it in their browser.**<br>
-> A scheduling tool, an invoicing app, an analytics dashboard, an AI writing tool.<br>
-> You measure it in money each month.
+<p align="center"><img src="../images/kinds/paid-web-app.svg" width="100%" alt="Paid web app: people pay you every month to use it in their browser. A scheduling tool, an invoicing app, an analytics dashboard, an AI writing tool. You measure it in money each month."></p>
 
 <p>
   <a href="../README.md#is-your-product-ready-for-people"><img src="../images/stages/1-grind.svg" width="13%" alt="1 Grind"></a>
@@ -16,7 +12,7 @@
   <a href="#step-6-to-7-made-it-to-s-tier"><img src="../images/stages/7-s-tier.svg" width="13%" alt="7 S-tier"></a>
 </p>
 
-Not live yet? Start with [Is your product ready for people?](../README.md#is-your-product-ready-for-people) and the [paid web app basics](../README.md#-paid-web-app).
+Not live yet? Start with [Is your product ready for people?](../README.md#is-your-product-ready-for-people) and the [paid web app basics](../README.md#paid-web-app).
 
 ![high] Do it first &nbsp;&nbsp; ![medium] Do it soon after &nbsp;&nbsp; ![low] Nice to have
 

@@ -1,10 +1,6 @@
 <p align="center"><a href="../README.md"><img src="../images/banner.svg" alt="Product Launch Checklist by dev.express" width="100%"></a></p>
 
-# 🐙 Open source project
-
-> **Your code is public on GitHub and anyone can use it.**<br>
-> A library, a framework, a self-hosted app, a CLI.<br>
-> You measure it in GitHub stars.
+<p align="center"><img src="../images/kinds/open-source.svg" width="100%" alt="Open source project: your code is public on GitHub and anyone can use it. A library, a framework, a self-hosted app, a CLI. You measure it in GitHub stars."></p>
 
 <p>
   <a href="../README.md#is-your-product-ready-for-people"><img src="../images/stages/1-grind.svg" width="13%" alt="1 Grind"></a>
@@ -16,7 +12,7 @@
   <a href="#step-6-to-7-made-it-to-s-tier"><img src="../images/stages/7-s-tier.svg" width="13%" alt="7 S-tier"></a>
 </p>
 
-Not public yet? Start with the [open source basics](../README.md#-open-source-project). If the project has a website, [Is your product ready for people?](../README.md#is-your-product-ready-for-people) applies to it too.
+Not public yet? Start with the [open source basics](../README.md#open-source-project). If the project has a website, [Is your product ready for people?](../README.md#is-your-product-ready-for-people) applies to it too.
 
 ![high] Do it first &nbsp;&nbsp; ![medium] Do it soon after &nbsp;&nbsp; ![low] Nice to have
 
