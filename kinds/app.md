@@ -1,70 +1,104 @@
-<h1 align="center">App you install</h1>
+<p align="center"><a href="../README.md"><img src="../images/banner.svg" alt="Product Launch Checklist by dev.express" width="100%"></a></p>
 
-<p align="center"><a href="../README.md">⬅ Product Launch Checklist</a></p>
+# 📱 App people install
 
-<p id="stages" align="center">
-  <a href="../README.md#app-you-install">Grind to Shipped</a> •
-  <a href="#shipped-to-first">Shipped to First</a> •
-  <a href="#first-to-ramen">First to Ramen</a> •
-  <a href="#ramen-to-freedom">Ramen to Freedom</a> •
-  <a href="#freedom-and-beyond">Freedom and beyond</a>
+> **People download it onto their phone, computer or browser.**<br>
+> An iPhone or Android app, a Mac or Windows app, a browser extension.<br>
+> You measure it in users or installs, or money if it is paid.
+
+<p>
+  <a href="../README.md#is-your-product-ready-for-people"><img src="../images/stages/1-grind.svg" width="13%" alt="1 Grind"></a>
+  <a href="../README.md#is-your-product-ready-for-people"><img src="../images/stages/2-shipped.svg" width="13%" alt="2 Shipped"></a>
+  <a href="#step-2-to-3-shipped-to-first"><img src="../images/stages/3-first.svg" width="13%" alt="3 First"></a>
+  <a href="#step-3-to-4-first-to-ramen"><img src="../images/stages/4-ramen.svg" width="13%" alt="4 Ramen"></a>
+  <a href="#step-4-to-5-ramen-to-freedom"><img src="../images/stages/5-freedom.svg" width="13%" alt="5 Freedom"></a>
+  <a href="#step-5-and-beyond"><img src="../images/stages/6-made-it.svg" width="13%" alt="6 Made it"></a>
+  <a href="#step-5-and-beyond"><img src="../images/stages/7-s-tier.svg" width="13%" alt="7 S-tier"></a>
 </p>
 
-A Mac, phone, desktop app or browser extension. A paid app counts money, a free one counts users or installs. Grind to Shipped is on the [main page](../README.md#app-you-install), together with the basics every product needs.
+Not in people's hands yet? Start with the [app basics](../README.md#-app-people-install).
 
----
+![high] Do it first &nbsp;&nbsp; ![medium] Do it soon after &nbsp;&nbsp; ![low] Nice to have
 
-## Shipped to First
+<br>
 
-![Goal](https://img.shields.io/badge/goal-one%20stranger%20installs%20and%20reviews-ff7a1a?style=flat-square)
+<p align="center"><img src="../images/dividers/divider.svg" width="100%" alt=""></p>
 
-- [ ] **Ten people you know install it:** ![high] Watch where they get stuck. Fix those before anyone else sees it.
-    * 🛠 [TestFlight](https://developer.apple.com/testflight/) for iPhone and Mac betas
+## Step 2 to 3: Shipped to First
 
-- [ ] **Useful within a minute:** ![high] The first run gets someone to the useful part in under a minute. Skip sign-up until it is needed.
+<img src="../images/stages/3-first.svg" width="64" align="left" alt="Step 3"> **You get here when someone you have never met installs it and leaves a review.**
 
-- [ ] **Post it where its users are:** ![high] Three places. Include a short screen recording.
+<br clear="left">
 
-- [ ] **Feedback from inside the app:** ![medium] A menu item or button that sends feedback straight to you.
+- [ ] **Ten people you know installed it and told you where they got stuck.** ![high]<br>
+  Fix those spots before anyone else sees it.<br>
+  🛠 [TestFlight](https://developer.apple.com/testflight/) for iPhone and Mac betas
 
-- [ ] **A stranger installs it:** ![high]
-- [ ] **A stranger leaves a rating or review:** ![high] That is First.
+- [ ] **A new user reaches the useful part within a minute.** ![high]<br>
+  Leave sign-up until it is actually needed.
 
-**[⬆ back to top](#stages)**
+- [ ] **You posted it in three places where its users are.** ![high]<br>
+  With a short screen recording.
 
-## First to Ramen
+- [ ] **People can send feedback from inside the app.** ![medium]
 
-![Goal](https://img.shields.io/badge/goal-1%2C000%20users%20or%20%241k%20a%20month-ff7a1a?style=flat-square)
+- [ ] **A stranger installs it.** ![high]
 
-- [ ] **Store search words in the name and first line:** ![high] Use the words people type in the store search, not your internal name for the feature.
-    * 📖 [Apple: product page](https://developer.apple.com/app-store/product-page/)
+- [ ] **A stranger leaves a rating or review.** ![high]<br>
+  You are on step 3.
 
-- [ ] **Ask for a rating at a good moment:** ![high] After the app has just done its job well, never on first launch. Use the system prompt so it is one tap.
-    * 📖 [Apple: ratings and reviews](https://developer.apple.com/app-store/ratings-and-reviews/)
+<br>
 
-- [ ] **Regular updates with notes:** ![medium] Each update says what changed. Stores favour apps that keep shipping.
-- [ ] **Answer every review:** ![medium] Especially the bad ones. Other people read your replies.
-- [ ] **Know your week-one retention:** ![high] How many people still use it a week after installing.
-- [ ] **Crashes reach you:** ![high]
-    * 🛠 [Sentry](https://sentry.io) · [Firebase Crashlytics](https://firebase.google.com/products/crashlytics)
+<p align="center"><img src="../images/dividers/divider.svg" width="100%" alt=""></p>
 
-**[⬆ back to top](#stages)**
+## Step 3 to 4: First to Ramen
 
-## Ramen to Freedom
+<img src="../images/stages/4-ramen.svg" width="64" align="left" alt="Step 4"> **You get here at 1,000 users, or $1k a month for a paid app.**
 
-![Goal](https://img.shields.io/badge/goal-10%2C000%20users%20or%20%2410k%20a%20month-ff7a1a?style=flat-square)
+<br clear="left">
 
-- [ ] **4 stars or more from at least 50 ratings:** ![high]
-- [ ] **Half still use it after a week:** ![high]
-- [ ] **One install channel you can describe in numbers:** ![high]
-- [ ] **Help pages for the common questions:** ![medium]
-- [ ] **Free and staying free: funding switched on:** ![medium] Sponsors, donations or a paid tier.
+- [ ] **The words people search for in the store are in your name or first line.** ![high]<br>
+  Their words, not your name for the feature.<br>
+  📖 [Apple: creating your product page](https://developer.apple.com/app-store/product-page/)
 
-**[⬆ back to top](#stages)**
+- [ ] **The app asks for a rating at a good moment.** ![high]<br>
+  Right after it has done its job well, never on first launch.<br>
+  📖 [Apple: ratings and reviews](https://developer.apple.com/app-store/ratings-and-reviews/)
 
-## Freedom and beyond
+- [ ] **Updates come out regularly and say what changed.** ![medium]
 
-A paid app follows the [paid web app](paid-web-app.md#freedom-to-made-it) from Freedom on. A free one follows the [open source project](open-source.md#freedom-to-made-it) where the items apply.
+- [ ] **Every review gets a reply.** ![medium]<br>
+  Especially the bad ones. Other people read your replies.
+
+- [ ] **You know how many people still use it a week after installing.** ![high]
+
+- [ ] **Crashes reach you.** ![high]<br>
+  🛠 [Sentry](https://sentry.io) · [Firebase Crashlytics](https://firebase.google.com/products/crashlytics)
+
+<br>
+
+<p align="center"><img src="../images/dividers/divider.svg" width="100%" alt=""></p>
+
+## Step 4 to 5: Ramen to Freedom
+
+<img src="../images/stages/5-freedom.svg" width="64" align="left" alt="Step 5"> **You get here at 10,000 users, or $10k a month for a paid app.**
+
+<br clear="left">
+
+- [ ] **4 stars or more, from at least 50 ratings.** ![high]
+- [ ] **Half the people who install it still use it a week later.** ![high]
+- [ ] **You can describe one way of getting installs in numbers.** ![high]
+- [ ] **The questions you answer most have help pages.** ![medium]
+- [ ] **If it stays free, people can fund it.** ![medium]<br>
+  Sponsors, donations or a paid tier.
+
+<br>
+
+<p align="center"><img src="../images/dividers/divider.svg" width="100%" alt=""></p>
+
+## Step 5 and beyond
+
+A paid app follows the [paid web app](paid-web-app.md#step-5-to-6-freedom-to-made-it) list from here. A free one follows the [open source project](open-source.md#step-5-to-6-freedom-to-made-it) list where it fits.
 
 [low]: ../images/low.svg
 [medium]: ../images/medium.svg

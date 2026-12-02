@@ -1,113 +1,156 @@
-<h1 align="center">Open source project</h1>
+<p align="center"><a href="../README.md"><img src="../images/banner.svg" alt="Product Launch Checklist by dev.express" width="100%"></a></p>
 
-<p align="center"><a href="../README.md">⬅ Product Launch Checklist</a></p>
+# 🐙 Open source project
 
-<p id="stages" align="center">
-  <a href="../README.md#open-source-project">Grind to Shipped</a> •
-  <a href="#shipped-to-first">Shipped to First</a> •
-  <a href="#first-to-ramen">First to Ramen</a> •
-  <a href="#ramen-to-freedom">Ramen to Freedom</a> •
-  <a href="#freedom-to-made-it">Freedom to Made it</a> •
-  <a href="#made-it-to-s-tier">Made it to S-tier</a>
+> **Your code is public on GitHub and anyone can use it.**<br>
+> A library, a framework, a self-hosted app, a CLI.<br>
+> You measure it in GitHub stars.
+
+<p>
+  <a href="../README.md#is-your-product-ready-for-people"><img src="../images/stages/1-grind.svg" width="13%" alt="1 Grind"></a>
+  <a href="../README.md#is-your-product-ready-for-people"><img src="../images/stages/2-shipped.svg" width="13%" alt="2 Shipped"></a>
+  <a href="#step-2-to-3-shipped-to-first"><img src="../images/stages/3-first.svg" width="13%" alt="3 First"></a>
+  <a href="#step-3-to-4-first-to-ramen"><img src="../images/stages/4-ramen.svg" width="13%" alt="4 Ramen"></a>
+  <a href="#step-4-to-5-ramen-to-freedom"><img src="../images/stages/5-freedom.svg" width="13%" alt="5 Freedom"></a>
+  <a href="#step-5-to-6-freedom-to-made-it"><img src="../images/stages/6-made-it.svg" width="13%" alt="6 Made it"></a>
+  <a href="#step-6-to-7-made-it-to-s-tier"><img src="../images/stages/7-s-tier.svg" width="13%" alt="7 S-tier"></a>
 </p>
 
-An open source project counts GitHub stars. Grind to Shipped is on the [main page](../README.md#open-source-project). If the project has a website, the [basics every product needs](../README.md#grind-to-shipped-every-product) apply to it too.
+Not public yet? Start with the [open source basics](../README.md#-open-source-project). If the project has a website, [Is your product ready for people?](../README.md#is-your-product-ready-for-people) applies to it too.
 
----
+![high] Do it first &nbsp;&nbsp; ![medium] Do it soon after &nbsp;&nbsp; ![low] Nice to have
 
-## Shipped to First
+<br>
 
-![Goal](https://img.shields.io/badge/goal-a%20stranger%20stars%2C%20files%20an%20issue%20or%20sends%20a%20PR-ff7a1a?style=flat-square)
+<p align="center"><img src="../images/dividers/divider.svg" width="100%" alt=""></p>
 
-- [ ] **Post it where its users are:** ![high] Show HN, the subreddit for your language or framework, the Discord or forum of the tool it plugs into. One place at a time, so you can answer every comment.
-    * 📖 [Show HN guidelines](https://news.ycombinator.com/showhn.html)
+## Step 2 to 3: Shipped to First
 
-- [ ] **Open the door to contributors:** ![high] Issues are switched on, there is a `CONTRIBUTING.md` and a few issues carry the `good first issue` label. GitHub surfaces those labels to people looking for something to work on.
-    * 📖 [GitHub: encouraging helpful contributions](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions)
+<img src="../images/stages/3-first.svg" width="64" align="left" alt="Step 3"> **You get here when someone you have never met stars it, opens an issue or sends a pull request.**
 
-- [ ] **Answer every issue within two days:** ![high] Even a "thanks, looking at this" keeps people around. A slow first reply is how projects lose first-time contributors.
+<br clear="left">
 
-- [ ] **Get on the lists for its field:** ![medium] The awesome lists and registries people browse when choosing tools. Read each list's contributing rules first.
-    * 🛠 [awesome lists index](https://github.com/sindresorhus/awesome)
+- [ ] **You posted it where its users hang out.** ![high]<br>
+  Show HN, the subreddit for your language or framework, the Discord or forum of the tool it plugs into. One place at a time, so you can answer every comment.<br>
+  📖 [Show HN guidelines](https://news.ycombinator.com/showhn.html)
 
-- [ ] **A stranger stars it, files an issue or sends a PR:** ![high] That is First.
+- [ ] **Newcomers can see how to help.** ![high]<br>
+  Issues are on, there is a `CONTRIBUTING.md` and a few issues are labelled `good first issue`. GitHub shows those labels to people looking for something to work on.<br>
+  📖 [GitHub: healthy contributions](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions)
 
-**[⬆ back to top](#stages)**
+- [ ] **Every issue gets a reply within two days.** ![high]<br>
+  Even "thanks, looking at this" keeps people around. A slow first reply is how projects lose first-time contributors.
 
-## First to Ramen
+- [ ] **It is on the lists people browse for its field.** ![medium]<br>
+  The awesome lists and registries for your language or tool. Read each list's rules first.<br>
+  🛠 [awesome](https://github.com/sindresorhus/awesome)
 
-![Goal](https://img.shields.io/badge/goal-1%2C000%20stars-ff7a1a?style=flat-square)
+- [ ] **A stranger stars it, opens an issue or sends a pull request.** ![high]<br>
+  You are on step 3.
 
-People find it and use it without you telling each one.
+<br>
 
-- [ ] **Docs with real examples:** ![high] In the README or on a docs site. Every option and command has an example that runs.
-    * 🛠 [Docusaurus](https://docusaurus.io) · [Starlight](https://starlight.astro.build) · [VitePress](https://vitepress.dev)
+<p align="center"><img src="../images/dividers/divider.svg" width="100%" alt=""></p>
 
-- [ ] **Regular releases with notes:** ![high] Each release says what changed and what to do when upgrading. GitHub can draft the notes from merged PRs.
-    * 📖 [GitHub: automatically generated release notes](https://docs.github.com/en/repositories/releasing-projects-on-github/automatically-generated-release-notes)
+## Step 3 to 4: First to Ramen
 
-- [ ] **Write the story once:** ![medium] Why you built it and how it works, as a post on your blog or dev.to. It gets shared far more than the repo link alone.
+<img src="../images/stages/4-ramen.svg" width="64" align="left" alt="Step 4"> **You get here at 1,000 stars, when people find it without you telling each one.**
 
-- [ ] **First outside contribution merged:** ![high] Thank the contributor in the release notes.
+<br clear="left">
 
-- [ ] **Other projects depend on it:** ![medium] The "Used by" count on the repo page shows it.
+- [ ] **Your docs have an example for everything.** ![high]<br>
+  In the README or on a docs site. Every option and command has an example that runs.<br>
+  🛠 [Docusaurus](https://docusaurus.io) · [Starlight](https://starlight.astro.build) · [VitePress](https://vitepress.dev)
 
-- [ ] **A place to talk:** ![medium] GitHub Discussions or a chat server, so questions stop landing in issues.
+- [ ] **Releases come out regularly and say what changed.** ![high]<br>
+  GitHub can write the notes from merged pull requests.<br>
+  📖 [Automatically generated release notes](https://docs.github.com/en/repositories/releasing-projects-on-github/automatically-generated-release-notes)
 
-**[⬆ back to top](#stages)**
+- [ ] **You wrote the story once.** ![medium]<br>
+  Why you built it and how it works, as a blog post. It gets shared far more than a repo link.
 
-## Ramen to Freedom
+- [ ] **Someone outside merged their first change.** ![high]<br>
+  Thank them in the release notes.
 
-![Goal](https://img.shields.io/badge/goal-10%2C000%20stars-ff7a1a?style=flat-square)
+- [ ] **Other projects depend on it.** ![medium]<br>
+  The "Used by" count on your repo page shows it.
 
-The project no longer rests on one person.
+- [ ] **Users have a place to talk.** ![medium]<br>
+  GitHub Discussions or a chat server, so questions stop landing in issues.
 
-- [ ] **A second person can merge:** ![high] Give a regular contributor maintainer rights.
-- [ ] **Community files in place:** ![high] `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md` and a short note on how decisions get made. The repo's Community Standards page shows what is missing.
-    * 📖 [Contributor Covenant](https://www.contributor-covenant.org)
-- [ ] **Tests run on every pull request:** ![high]
+<br>
 
-    ```yaml
-    # .github/workflows/test.yml
-    on: [pull_request]
-    jobs:
-      test:
-        runs-on: ubuntu-latest
-        steps:
-          - uses: actions/checkout@v4
-          - run: npm ci && npm test
-    ```
+<p align="center"><img src="../images/dividers/divider.svg" width="100%" alt=""></p>
 
-- [ ] **At least 3 in 10 merged PRs from others:** ![medium] Over the last 90 days.
-- [ ] **A 1.0 release:** ![high] With a clear statement of what stays stable.
-    * 📖 [Semantic Versioning](https://semver.org)
-- [ ] **A security policy:** ![high] A `SECURITY.md` that says how to report a problem privately. Turn on private vulnerability reporting in the repo settings.
-- [ ] **Funding switched on:** ![medium] GitHub Sponsors or Open Collective, linked from a `FUNDING.yml`.
-    * 🛠 [GitHub Sponsors](https://github.com/sponsors) · [Open Collective](https://opencollective.com)
+## Step 4 to 5: Ramen to Freedom
 
-**[⬆ back to top](#stages)**
+<img src="../images/stages/5-freedom.svg" width="64" align="left" alt="Step 5"> **You get here at 10,000 stars, when the project no longer rests on you alone.**
 
-## Freedom to Made it
+<br clear="left">
 
-![Goal](https://img.shields.io/badge/goal-30%2C000%20stars-ff7a1a?style=flat-square)
+- [ ] **Someone else can merge.** ![high]<br>
+  Give a regular contributor maintainer rights.
 
-- [ ] **Releases go out without the founder:** ![high]
-- [ ] **Contributors from more than one company:** ![high] Regularly, not once.
-- [ ] **Security reports handled on a stated timeline:** ![high] Written in `SECURITY.md`.
-- [ ] **Someone is paid to work on it:** ![medium] By sponsors or an employer.
+- [ ] **Your community files are in place.** ![high]<br>
+  `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md` and a short note on how decisions get made. Your repo's Community Standards page shows what is missing.<br>
+  📖 [Contributor Covenant](https://www.contributor-covenant.org)
 
-**[⬆ back to top](#stages)**
+- [ ] **Tests run on every pull request.** ![high]
 
-## Made it to S-tier
+  ```yaml
+  # .github/workflows/test.yml
+  on: [pull_request]
+  jobs:
+    test:
+      runs-on: ubuntu-latest
+      steps:
+        - uses: actions/checkout@v4
+        - run: npm ci && npm test
+  ```
 
-![Goal](https://img.shields.io/badge/goal-75%2C000%20stars-ff7a1a?style=flat-square)
+- [ ] **At least 3 in 10 merged changes come from other people.** ![medium]<br>
+  Over the last 90 days.
 
-- [ ] **A home that outlasts any one person:** ![high] A foundation, a company or a written succession plan.
-    * 📖 [OpenJS Foundation](https://openjsf.org) · [Linux Foundation](https://www.linuxfoundation.org)
-- [ ] **Well-known projects build on it:** ![high]
-- [ ] **Older versions get fixes for a stated time:** ![medium] A published support policy.
+- [ ] **You released 1.0 and said what stays stable.** ![high]<br>
+  📖 [Semantic Versioning](https://semver.org)
 
-**[⬆ back to top](#stages)**
+- [ ] **People know how to report a security problem privately.** ![high]<br>
+  A `SECURITY.md`, and private vulnerability reporting switched on in the repo settings.
+
+- [ ] **People can fund it.** ![medium]<br>
+  🛠 [GitHub Sponsors](https://github.com/sponsors) · [Open Collective](https://opencollective.com)
+
+<br>
+
+<p align="center"><img src="../images/dividers/divider.svg" width="100%" alt=""></p>
+
+## Step 5 to 6: Freedom to Made it
+
+<img src="../images/stages/6-made-it.svg" width="64" align="left" alt="Step 6"> **You get here at 30,000 stars.**
+
+<br clear="left">
+
+- [ ] **Releases go out without you.** ![high]
+- [ ] **People from more than one company contribute regularly.** ![high]
+- [ ] **Security reports are handled within a time you have published.** ![high]
+- [ ] **Someone is paid to work on it.** ![medium]<br>
+  Through sponsors or an employer.
+
+<br>
+
+<p align="center"><img src="../images/dividers/divider.svg" width="100%" alt=""></p>
+
+## Step 6 to 7: Made it to S-tier
+
+<img src="../images/stages/7-s-tier.svg" width="64" align="left" alt="Step 7"> **You get here at 75,000 stars.**
+
+<br clear="left">
+
+- [ ] **The project would outlast you.** ![high]<br>
+  A foundation, a company or a written plan for who takes over.<br>
+  📖 [OpenJS Foundation](https://openjsf.org) · [Linux Foundation](https://www.linuxfoundation.org)
+- [ ] **Well-known projects are built on it.** ![high]
+- [ ] **Older versions get fixes for a time you have published.** ![medium]
 
 [low]: ../images/low.svg
 [medium]: ../images/medium.svg

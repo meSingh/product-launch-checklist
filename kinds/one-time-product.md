@@ -1,64 +1,96 @@
-<h1 align="center">One-time product</h1>
+<p align="center"><a href="../README.md"><img src="../images/banner.svg" alt="Product Launch Checklist by dev.express" width="100%"></a></p>
 
-<p align="center"><a href="../README.md">⬅ Product Launch Checklist</a></p>
+# 📦 One-time product
 
-<p id="stages" align="center">
-  <a href="../README.md#one-time-product">Grind to Shipped</a> •
-  <a href="#shipped-to-first">Shipped to First</a> •
-  <a href="#first-to-ramen">First to Ramen</a> •
-  <a href="#ramen-to-freedom">Ramen to Freedom</a> •
-  <a href="#freedom-and-beyond">Freedom and beyond</a>
+> **People pay once and download it.**<br>
+> A template, a starter kit, a UI kit, a course, an ebook.<br>
+> You measure it in money each month, averaged over three months.
+
+<p>
+  <a href="../README.md#is-your-product-ready-for-people"><img src="../images/stages/1-grind.svg" width="13%" alt="1 Grind"></a>
+  <a href="../README.md#is-your-product-ready-for-people"><img src="../images/stages/2-shipped.svg" width="13%" alt="2 Shipped"></a>
+  <a href="#step-2-to-3-shipped-to-first"><img src="../images/stages/3-first.svg" width="13%" alt="3 First"></a>
+  <a href="#step-3-to-4-first-to-ramen"><img src="../images/stages/4-ramen.svg" width="13%" alt="4 Ramen"></a>
+  <a href="#step-4-to-5-ramen-to-freedom"><img src="../images/stages/5-freedom.svg" width="13%" alt="5 Freedom"></a>
+  <a href="#step-5-and-beyond"><img src="../images/stages/6-made-it.svg" width="13%" alt="6 Made it"></a>
+  <a href="#step-5-and-beyond"><img src="../images/stages/7-s-tier.svg" width="13%" alt="7 S-tier"></a>
 </p>
 
-A template, a starter kit or a course. It counts money a month, averaged over the last three months. Grind to Shipped is on the [main page](../README.md#one-time-product), together with the basics every product needs.
+Not on sale yet? Start with [Is your product ready for people?](../README.md#is-your-product-ready-for-people) and the [one-time product basics](../README.md#-one-time-product).
 
----
+![high] Do it first &nbsp;&nbsp; ![medium] Do it soon after &nbsp;&nbsp; ![low] Nice to have
 
-## Shipped to First
+<br>
 
-![Goal](https://img.shields.io/badge/goal-one%20stranger%20buys-ff7a1a?style=flat-square)
+<p align="center"><img src="../images/dividers/divider.svg" width="100%" alt=""></p>
 
-- [ ] **Five people try it first:** ![high] Give it free to five people who would use it. Ask what was missing and what they would pay.
+## Step 2 to 3: Shipped to First
 
-- [ ] **A free piece that stands alone:** ![high] A sample chapter, a small version or one component. It is the thing you share, and it shows the quality of the rest.
+<img src="../images/stages/3-first.svg" width="64" align="left" alt="Step 3"> **You get here when someone you have never met buys it.**
 
-- [ ] **Post the free piece where buyers are:** ![high] Three places where your buyers already spend time. Lead with the free piece and link the full product at the end.
+<br clear="left">
 
-- [ ] **Analytics up to the buy button:** ![high] You can see who came and how many reached checkout, not only who bought.
-    * 🛠 [Plausible](https://plausible.io) · [Umami](https://umami.is)
+- [ ] **Five people have tried it and told you what was missing.** ![high]<br>
+  Give it free to five people who would use it. Ask what they would pay.
 
-- [ ] **A stranger buys:** ![high] That is First.
-    * 🛠 [Lemon Squeezy](https://www.lemonsqueezy.com) · [Gumroad](https://gumroad.com) · [Paddle](https://www.paddle.com) handle tax and delivery for you.
+- [ ] **There is a free piece people can share.** ![high]<br>
+  A sample chapter, a small version or one component. It shows the quality of the rest.
 
-**[⬆ back to top](#stages)**
+- [ ] **You posted the free piece in three places where buyers are.** ![high]<br>
+  Lead with the free piece and link the full product at the end.
 
-## First to Ramen
+- [ ] **You can see how many people reach the buy button.** ![high]<br>
+  Not only who bought.<br>
+  🛠 [Plausible](https://plausible.io) · [Umami](https://umami.is)
 
-![Goal](https://img.shields.io/badge/goal-%241k%20a%20month-ff7a1a?style=flat-square)
+- [ ] **A stranger buys.** ![high]<br>
+  You are on step 3.
 
-- [ ] **Ten buyers who are not friends:** ![high]
-- [ ] **Show what buyers made:** ![high] Ask each buyer what they built with it and put the best on the sales page, with their permission.
-- [ ] **A page for every search:** ![medium] One page for each thing people search for that the product answers ("Next.js SaaS starter with Stripe").
-- [ ] **A public updates page:** ![medium] Buyers and visitors see it is kept current.
-- [ ] **An email for people not ready yet:** ![high] Most visitors will not buy on the first visit. A free piece in exchange for an email lets you reach them again.
-    * 🛠 [Buttondown](https://buttondown.com) · [Kit](https://kit.com)
+<br>
 
-**[⬆ back to top](#stages)**
+<p align="center"><img src="../images/dividers/divider.svg" width="100%" alt=""></p>
 
-## Ramen to Freedom
+## Step 3 to 4: First to Ramen
 
-![Goal](https://img.shields.io/badge/goal-%2410k%20a%20month-ff7a1a?style=flat-square)
+<img src="../images/stages/4-ramen.svg" width="64" align="left" alt="Step 4"> **You get here at $1k a month.**
 
-- [ ] **Sales in quiet months:** ![high] Money comes in during months when you post nothing.
-- [ ] **Something more for past buyers:** ![high] A second product or a bigger version. Selling to people who already trust you is far easier than finding new ones.
-- [ ] **Affiliates:** ![medium] A partner page with terms, so others sell it for a share.
-- [ ] **Updates reach buyers:** ![medium] Buyers hear about new versions without asking.
+<br clear="left">
 
-**[⬆ back to top](#stages)**
+- [ ] **Ten buyers who are not your friends.** ![high]
+- [ ] **Your sales page shows what buyers made with it.** ![high]<br>
+  Ask each buyer and show the best, with their permission.
+- [ ] **You have a page for every search that should find you.** ![medium]<br>
+  One for each thing people look for that your product answers ("Next.js starter with Stripe").
+- [ ] **People can see it is kept up to date.** ![medium]<br>
+  A public updates page.
+- [ ] **People who are not ready to buy can leave their email.** ![high]<br>
+  Most visitors do not buy on the first visit. A free piece in return for an email lets you reach them again.<br>
+  🛠 [Buttondown](https://buttondown.com) · [Kit](https://kit.com)
 
-## Freedom and beyond
+<br>
 
-From Freedom on, follow the [paid web app](paid-web-app.md#freedom-to-made-it) lists.
+<p align="center"><img src="../images/dividers/divider.svg" width="100%" alt=""></p>
+
+## Step 4 to 5: Ramen to Freedom
+
+<img src="../images/stages/5-freedom.svg" width="64" align="left" alt="Step 5"> **You get here at $10k a month.**
+
+<br clear="left">
+
+- [ ] **Sales come in during months you post nothing.** ![high]
+- [ ] **Past buyers have something more to buy.** ![high]<br>
+  A second product or a bigger version. Selling to people who already trust you is far easier.
+- [ ] **Others sell it for a share.** ![medium]<br>
+  An affiliate page with clear terms.
+- [ ] **Buyers hear about updates without asking.** ![medium]
+
+<br>
+
+<p align="center"><img src="../images/dividers/divider.svg" width="100%" alt=""></p>
+
+## Step 5 and beyond
+
+From here, follow the [paid web app](paid-web-app.md#step-5-to-6-freedom-to-made-it) list.
 
 [low]: ../images/low.svg
 [medium]: ../images/medium.svg
