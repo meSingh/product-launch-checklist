@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/banner.svg" alt="Product Launch Checklist by dev.express" width="100%">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="images/banner-dark.svg"><img src="images/banner-light.svg" alt="Product Launch Checklist by dev.express" width="100%"></picture>
 </p>
 
 <p align="center">
@@ -24,13 +24,13 @@
 Every product climbs the same seven steps. Find the one you are on and open its list.
 
 <p align="center">
-  <a href="#is-your-product-ready-for-people"><img src="images/stages/1-grind.svg" width="13%" alt="1 Grind: still building"></a>
-  <a href="#what-are-you-building"><img src="images/stages/2-shipped.svg" width="13%" alt="2 Shipped: live and working"></a>
-  <a href="#what-are-you-building"><img src="images/stages/3-first.svg" width="13%" alt="3 First: a stranger chose it"></a>
-  <a href="#what-are-you-building"><img src="images/stages/4-ramen.svg" width="13%" alt="4 Ramen: 1k users or $1k a month"></a>
-  <a href="#what-are-you-building"><img src="images/stages/5-freedom.svg" width="13%" alt="5 Freedom: 10k users or $10k a month"></a>
-  <a href="#what-are-you-building"><img src="images/stages/6-made-it.svg" width="13%" alt="6 Made it: 100k users or $30k a month"></a>
-  <a href="#what-are-you-building"><img src="images/stages/7-s-tier.svg" width="13%" alt="7 S-tier: 1M users or $100k a month"></a>
+  <a href="#is-your-product-ready-for-people"><picture><source media="(prefers-color-scheme: dark)" srcset="images/stages/1-grind-dark.svg"><img src="images/stages/1-grind-light.svg" width="13%" alt="1 Grind: still building"></picture></a>
+  <a href="#what-are-you-building"><picture><source media="(prefers-color-scheme: dark)" srcset="images/stages/2-shipped-dark.svg"><img src="images/stages/2-shipped-light.svg" width="13%" alt="2 Shipped: live and working"></picture></a>
+  <a href="#what-are-you-building"><picture><source media="(prefers-color-scheme: dark)" srcset="images/stages/3-first-dark.svg"><img src="images/stages/3-first-light.svg" width="13%" alt="3 First: a stranger chose it"></picture></a>
+  <a href="#what-are-you-building"><picture><source media="(prefers-color-scheme: dark)" srcset="images/stages/4-ramen-dark.svg"><img src="images/stages/4-ramen-light.svg" width="13%" alt="4 Ramen: 1k users or $1k a month"></picture></a>
+  <a href="#what-are-you-building"><picture><source media="(prefers-color-scheme: dark)" srcset="images/stages/5-freedom-dark.svg"><img src="images/stages/5-freedom-light.svg" width="13%" alt="5 Freedom: 10k users or $10k a month"></picture></a>
+  <a href="#what-are-you-building"><picture><source media="(prefers-color-scheme: dark)" srcset="images/stages/6-made-it-dark.svg"><img src="images/stages/6-made-it-light.svg" width="13%" alt="6 Made it: 100k users or $30k a month"></picture></a>
+  <a href="#what-are-you-building"><picture><source media="(prefers-color-scheme: dark)" srcset="images/stages/7-s-tier-dark.svg"><img src="images/stages/7-s-tier-light.svg" width="13%" alt="7 S-tier: 1M users or $100k a month"></picture></a>
 </p>
 
 | Step | You are here when | If you charge | If it is free |
@@ -51,7 +51,7 @@ Every product climbs the same seven steps. Find the one you are on and open its 
 
 ## Is your product ready for people?
 
-<img src="images/stages/1-grind.svg" width="64" align="left" alt="Step 1"> **From step 1 to step 2: Grind to Shipped**<br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/stages/1-grind-dark.svg"><img src="images/stages/1-grind-light.svg" width="64" align="left" alt="Step 1"></picture> **From step 1 to step 2: Grind to Shipped**<br>
 Your product is Shipped when a stranger can open it, find it and trust it without your help. Work through the sections below from top to bottom. Once every ![high] item is ticked, you are on step 2.
 
 <br clear="left">
@@ -556,7 +556,7 @@ Each kind of product has a few more things to get right before launch, and its o
 
 <a name="paid-web-app"></a>
 
-<p align="center"><a href="kinds/paid-web-app.md"><img src="images/kinds/paid-web-app.svg" width="100%" alt="Paid web app: people pay you every month to use it in their browser. A scheduling tool, an invoicing app, an analytics dashboard, an AI writing tool. You measure it in money each month."></a></p>
+<p align="center"><a href="kinds/paid-web-app.md"><picture><source media="(prefers-color-scheme: dark)" srcset="images/kinds/paid-web-app-dark.svg"><img src="images/kinds/paid-web-app-light.svg" width="100%" alt="Paid web app: people pay you every month to use it in their browser. A scheduling tool, an invoicing app, an analytics dashboard, an AI writing tool. You measure it in money each month."></picture></a></p>
 
 - [ ] **You can say what it does and who it is for in one sentence.** ![high]
 
@@ -589,19 +589,19 @@ Each kind of product has a few more things to get right before launch, and its o
   **Fix:** Pick a day within two weeks and message a friend.
 
 <p>
-  <img src="images/next/label.svg" width="15%" alt="Your next step">
-  <a href="kinds/paid-web-app.md#step-2-to-3-shipped-to-first"><img src="images/next/to-first.svg" width="15%" alt="Step 3: First"></a>
-  <a href="kinds/paid-web-app.md#step-3-to-4-first-to-ramen"><img src="images/next/to-ramen.svg" width="15%" alt="Step 4: Ramen"></a>
-  <a href="kinds/paid-web-app.md#step-4-to-5-ramen-to-freedom"><img src="images/next/to-freedom.svg" width="15%" alt="Step 5: Freedom"></a>
-  <a href="kinds/paid-web-app.md#step-5-to-6-freedom-to-made-it"><img src="images/next/to-made-it.svg" width="15%" alt="Step 6: Made it"></a>
-  <a href="kinds/paid-web-app.md#step-6-to-7-made-it-to-s-tier"><img src="images/next/to-s-tier.svg" width="15%" alt="Step 7: S-tier"></a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="images/next/label-dark.svg"><img src="images/next/label-light.svg" width="15%" alt="Your next step"></picture>
+  <a href="kinds/paid-web-app.md#step-2-to-3-shipped-to-first"><picture><source media="(prefers-color-scheme: dark)" srcset="images/next/to-first-dark.svg"><img src="images/next/to-first-light.svg" width="15%" alt="Step 3: First"></picture></a>
+  <a href="kinds/paid-web-app.md#step-3-to-4-first-to-ramen"><picture><source media="(prefers-color-scheme: dark)" srcset="images/next/to-ramen-dark.svg"><img src="images/next/to-ramen-light.svg" width="15%" alt="Step 4: Ramen"></picture></a>
+  <a href="kinds/paid-web-app.md#step-4-to-5-ramen-to-freedom"><picture><source media="(prefers-color-scheme: dark)" srcset="images/next/to-freedom-dark.svg"><img src="images/next/to-freedom-light.svg" width="15%" alt="Step 5: Freedom"></picture></a>
+  <a href="kinds/paid-web-app.md#step-5-to-6-freedom-to-made-it"><picture><source media="(prefers-color-scheme: dark)" srcset="images/next/to-made-it-dark.svg"><img src="images/next/to-made-it-light.svg" width="15%" alt="Step 6: Made it"></picture></a>
+  <a href="kinds/paid-web-app.md#step-6-to-7-made-it-to-s-tier"><picture><source media="(prefers-color-scheme: dark)" srcset="images/next/to-s-tier-dark.svg"><img src="images/next/to-s-tier-light.svg" width="15%" alt="Step 7: S-tier"></picture></a>
 </p>
 
 <br>
 
 <a name="open-source-project"></a>
 
-<p align="center"><a href="kinds/open-source.md"><img src="images/kinds/open-source.svg" width="100%" alt="Open source project: your code is public on GitHub and anyone can use it. A library, a framework, a self-hosted app, a CLI. You measure it in GitHub stars."></a></p>
+<p align="center"><a href="kinds/open-source.md"><picture><source media="(prefers-color-scheme: dark)" srcset="images/kinds/open-source-dark.svg"><img src="images/kinds/open-source-light.svg" width="100%" alt="Open source project: your code is public on GitHub and anyone can use it. A library, a framework, a self-hosted app, a CLI. You measure it in GitHub stars."></picture></a></p>
 
 - [ ] **The top of your README says what it is and shows it working.** ![high]
 
@@ -647,19 +647,19 @@ Each kind of product has a few more things to get right before launch, and its o
   **Fix:** Add each missing step to the README.
 
 <p>
-  <img src="images/next/label.svg" width="15%" alt="Your next step">
-  <a href="kinds/open-source.md#step-2-to-3-shipped-to-first"><img src="images/next/to-first.svg" width="15%" alt="Step 3: First"></a>
-  <a href="kinds/open-source.md#step-3-to-4-first-to-ramen"><img src="images/next/to-ramen.svg" width="15%" alt="Step 4: Ramen"></a>
-  <a href="kinds/open-source.md#step-4-to-5-ramen-to-freedom"><img src="images/next/to-freedom.svg" width="15%" alt="Step 5: Freedom"></a>
-  <a href="kinds/open-source.md#step-5-to-6-freedom-to-made-it"><img src="images/next/to-made-it.svg" width="15%" alt="Step 6: Made it"></a>
-  <a href="kinds/open-source.md#step-6-to-7-made-it-to-s-tier"><img src="images/next/to-s-tier.svg" width="15%" alt="Step 7: S-tier"></a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="images/next/label-dark.svg"><img src="images/next/label-light.svg" width="15%" alt="Your next step"></picture>
+  <a href="kinds/open-source.md#step-2-to-3-shipped-to-first"><picture><source media="(prefers-color-scheme: dark)" srcset="images/next/to-first-dark.svg"><img src="images/next/to-first-light.svg" width="15%" alt="Step 3: First"></picture></a>
+  <a href="kinds/open-source.md#step-3-to-4-first-to-ramen"><picture><source media="(prefers-color-scheme: dark)" srcset="images/next/to-ramen-dark.svg"><img src="images/next/to-ramen-light.svg" width="15%" alt="Step 4: Ramen"></picture></a>
+  <a href="kinds/open-source.md#step-4-to-5-ramen-to-freedom"><picture><source media="(prefers-color-scheme: dark)" srcset="images/next/to-freedom-dark.svg"><img src="images/next/to-freedom-light.svg" width="15%" alt="Step 5: Freedom"></picture></a>
+  <a href="kinds/open-source.md#step-5-to-6-freedom-to-made-it"><picture><source media="(prefers-color-scheme: dark)" srcset="images/next/to-made-it-dark.svg"><img src="images/next/to-made-it-light.svg" width="15%" alt="Step 6: Made it"></picture></a>
+  <a href="kinds/open-source.md#step-6-to-7-made-it-to-s-tier"><picture><source media="(prefers-color-scheme: dark)" srcset="images/next/to-s-tier-dark.svg"><img src="images/next/to-s-tier-light.svg" width="15%" alt="Step 7: S-tier"></picture></a>
 </p>
 
 <br>
 
 <a name="one-time-product"></a>
 
-<p align="center"><a href="kinds/one-time-product.md"><img src="images/kinds/one-time-product.svg" width="100%" alt="One-time product: people pay once and download it. A template, a starter kit, a UI kit, a course, an ebook. You measure it in money each month."></a></p>
+<p align="center"><a href="kinds/one-time-product.md"><picture><source media="(prefers-color-scheme: dark)" srcset="images/kinds/one-time-product-dark.svg"><img src="images/kinds/one-time-product-light.svg" width="100%" alt="One-time product: people pay once and download it. A template, a starter kit, a UI kit, a course, an ebook. You measure it in money each month."></picture></a></p>
 
 - [ ] **You can say what the buyer ends up with in one sentence.** ![high]
 
@@ -693,17 +693,17 @@ Each kind of product has a few more things to get right before launch, and its o
   **Fix:** Decide your terms and add the sentence.
 
 <p>
-  <img src="images/next/label.svg" width="15%" alt="Your next step">
-  <a href="kinds/one-time-product.md#step-2-to-3-shipped-to-first"><img src="images/next/to-first.svg" width="15%" alt="Step 3: First"></a>
-  <a href="kinds/one-time-product.md#step-3-to-4-first-to-ramen"><img src="images/next/to-ramen.svg" width="15%" alt="Step 4: Ramen"></a>
-  <a href="kinds/one-time-product.md#step-4-to-5-ramen-to-freedom"><img src="images/next/to-freedom.svg" width="15%" alt="Step 5: Freedom"></a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="images/next/label-dark.svg"><img src="images/next/label-light.svg" width="15%" alt="Your next step"></picture>
+  <a href="kinds/one-time-product.md#step-2-to-3-shipped-to-first"><picture><source media="(prefers-color-scheme: dark)" srcset="images/next/to-first-dark.svg"><img src="images/next/to-first-light.svg" width="15%" alt="Step 3: First"></picture></a>
+  <a href="kinds/one-time-product.md#step-3-to-4-first-to-ramen"><picture><source media="(prefers-color-scheme: dark)" srcset="images/next/to-ramen-dark.svg"><img src="images/next/to-ramen-light.svg" width="15%" alt="Step 4: Ramen"></picture></a>
+  <a href="kinds/one-time-product.md#step-4-to-5-ramen-to-freedom"><picture><source media="(prefers-color-scheme: dark)" srcset="images/next/to-freedom-dark.svg"><img src="images/next/to-freedom-light.svg" width="15%" alt="Step 5: Freedom"></picture></a>
 </p>
 
 <br>
 
 <a name="app-people-install"></a>
 
-<p align="center"><a href="kinds/app.md"><img src="images/kinds/app.svg" width="100%" alt="App people install: people download it onto their phone, computer or browser. An iPhone or Android app, a Mac or Windows app, a browser extension. You measure it in users or installs, or money if it is paid."></a></p>
+<p align="center"><a href="kinds/app.md"><picture><source media="(prefers-color-scheme: dark)" srcset="images/kinds/app-dark.svg"><img src="images/kinds/app-light.svg" width="100%" alt="App people install: people download it onto their phone, computer or browser. An iPhone or Android app, a Mac or Windows app, a browser extension. You measure it in users or installs, or money if it is paid."></picture></a></p>
 
 - [ ] **It installs without warnings.** ![high]
 
@@ -738,17 +738,17 @@ Each kind of product has a few more things to get right before launch, and its o
   **Fix:** Finish the paid apps agreement and tax forms in your store account. Purchases stay switched off until you do.
 
 <p>
-  <img src="images/next/label.svg" width="15%" alt="Your next step">
-  <a href="kinds/app.md#step-2-to-3-shipped-to-first"><img src="images/next/to-first.svg" width="15%" alt="Step 3: First"></a>
-  <a href="kinds/app.md#step-3-to-4-first-to-ramen"><img src="images/next/to-ramen.svg" width="15%" alt="Step 4: Ramen"></a>
-  <a href="kinds/app.md#step-4-to-5-ramen-to-freedom"><img src="images/next/to-freedom.svg" width="15%" alt="Step 5: Freedom"></a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="images/next/label-dark.svg"><img src="images/next/label-light.svg" width="15%" alt="Your next step"></picture>
+  <a href="kinds/app.md#step-2-to-3-shipped-to-first"><picture><source media="(prefers-color-scheme: dark)" srcset="images/next/to-first-dark.svg"><img src="images/next/to-first-light.svg" width="15%" alt="Step 3: First"></picture></a>
+  <a href="kinds/app.md#step-3-to-4-first-to-ramen"><picture><source media="(prefers-color-scheme: dark)" srcset="images/next/to-ramen-dark.svg"><img src="images/next/to-ramen-light.svg" width="15%" alt="Step 4: Ramen"></picture></a>
+  <a href="kinds/app.md#step-4-to-5-ramen-to-freedom"><picture><source media="(prefers-color-scheme: dark)" srcset="images/next/to-freedom-dark.svg"><img src="images/next/to-freedom-light.svg" width="15%" alt="Step 5: Freedom"></picture></a>
 </p>
 
 <br>
 
 <a name="tool-for-developers"></a>
 
-<p align="center"><a href="kinds/developer-tool.md"><img src="images/kinds/developer-tool.svg" width="100%" alt="Tool for developers: other developers build with it. An npm or PyPI package, a CLI, an API, an MCP server. You measure it in downloads each month."></a></p>
+<p align="center"><a href="kinds/developer-tool.md"><picture><source media="(prefers-color-scheme: dark)" srcset="images/kinds/developer-tool-dark.svg"><img src="images/kinds/developer-tool-light.svg" width="100%" alt="Tool for developers: other developers build with it. An npm or PyPI package, a CLI, an API, an MCP server. You measure it in downloads each month."></picture></a></p>
 
 - [ ] **Developers can get it where they usually look.** ![high]
 
@@ -798,10 +798,10 @@ Each kind of product has a few more things to get right before launch, and its o
   **Fix:** Rewrite each error to name the problem and the next step.
 
 <p>
-  <img src="images/next/label.svg" width="15%" alt="Your next step">
-  <a href="kinds/developer-tool.md#step-2-to-3-shipped-to-first"><img src="images/next/to-first.svg" width="15%" alt="Step 3: First"></a>
-  <a href="kinds/developer-tool.md#step-3-to-4-first-to-ramen"><img src="images/next/to-ramen.svg" width="15%" alt="Step 4: Ramen"></a>
-  <a href="kinds/developer-tool.md#step-4-to-5-ramen-to-freedom"><img src="images/next/to-freedom.svg" width="15%" alt="Step 5: Freedom"></a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="images/next/label-dark.svg"><img src="images/next/label-light.svg" width="15%" alt="Your next step"></picture>
+  <a href="kinds/developer-tool.md#step-2-to-3-shipped-to-first"><picture><source media="(prefers-color-scheme: dark)" srcset="images/next/to-first-dark.svg"><img src="images/next/to-first-light.svg" width="15%" alt="Step 3: First"></picture></a>
+  <a href="kinds/developer-tool.md#step-3-to-4-first-to-ramen"><picture><source media="(prefers-color-scheme: dark)" srcset="images/next/to-ramen-dark.svg"><img src="images/next/to-ramen-light.svg" width="15%" alt="Step 4: Ramen"></picture></a>
+  <a href="kinds/developer-tool.md#step-4-to-5-ramen-to-freedom"><picture><source media="(prefers-color-scheme: dark)" srcset="images/next/to-freedom-dark.svg"><img src="images/next/to-freedom-light.svg" width="15%" alt="Step 5: Freedom"></picture></a>
 </p>
 
 <br>

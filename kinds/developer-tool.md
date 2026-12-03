@@ -1,15 +1,11 @@
-<p align="center"><a href="../README.md"><img src="../images/banner.svg" alt="Product Launch Checklist by dev.express" width="100%"></a></p>
+<p align="center"><a href="../README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/kinds/developer-tool-banner-dark.svg"><img src="../images/kinds/developer-tool-banner-light.svg" width="100%" alt="Product Launch Checklist for developer tools: other developers build with it. You measure it in downloads each month."></picture></a></p>
 
-<p align="center"><img src="../images/kinds/developer-tool.svg" width="100%" alt="Tool for developers: other developers build with it. An npm or PyPI package, a CLI, an API, an MCP server. You measure it in downloads each month."></p>
-
-<p>
-  <a href="../README.md#is-your-product-ready-for-people"><img src="../images/stages/1-grind.svg" width="13%" alt="1 Grind"></a>
-  <a href="../README.md#is-your-product-ready-for-people"><img src="../images/stages/2-shipped.svg" width="13%" alt="2 Shipped"></a>
-  <a href="#step-2-to-3-shipped-to-first"><img src="../images/stages/3-first.svg" width="13%" alt="3 First"></a>
-  <a href="#step-3-to-4-first-to-ramen"><img src="../images/stages/4-ramen.svg" width="13%" alt="4 Ramen"></a>
-  <a href="#step-4-to-5-ramen-to-freedom"><img src="../images/stages/5-freedom.svg" width="13%" alt="5 Freedom"></a>
-  <a href="#step-5-and-beyond"><img src="../images/stages/6-made-it.svg" width="13%" alt="6 Made it"></a>
-  <a href="#step-5-and-beyond"><img src="../images/stages/7-s-tier.svg" width="13%" alt="7 S-tier"></a>
+<p align="center">
+  <a href="../README.md#is-your-product-ready-for-people"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/kinds/developer-tool/1-grind-dark.svg"><img src="../images/kinds/developer-tool/1-grind-light.svg" width="13%" alt="Step 1: Grind"></picture></a>
+  <a href="../README.md#is-your-product-ready-for-people"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/kinds/developer-tool/2-shipped-dark.svg"><img src="../images/kinds/developer-tool/2-shipped-light.svg" width="13%" alt="Step 2: Shipped"></picture></a>
+  <a href="#step-2-to-3-shipped-to-first"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/kinds/developer-tool/3-first-dark.svg"><img src="../images/kinds/developer-tool/3-first-light.svg" width="13%" alt="Step 3: First"></picture></a>
+  <a href="#step-3-to-4-first-to-ramen"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/kinds/developer-tool/4-ramen-dark.svg"><img src="../images/kinds/developer-tool/4-ramen-light.svg" width="13%" alt="Step 4: Ramen"></picture></a>
+  <a href="#step-4-to-5-ramen-to-freedom"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/kinds/developer-tool/5-freedom-dark.svg"><img src="../images/kinds/developer-tool/5-freedom-light.svg" width="13%" alt="Step 5: Freedom"></picture></a>
 </p>
 
 Not published yet? Start with the [developer tool basics](../README.md#tool-for-developers). If it is open source, the [open source project](open-source.md) list applies too. If you charge for it, use the [paid web app](paid-web-app.md) list for selling it.
@@ -24,9 +20,16 @@ Every item says **how** to do it and what **done** looks like.
 
 ## Step 2 to 3: Shipped to First
 
-<img src="../images/stages/3-first.svg" width="64" align="left" alt="Step 3"> **You get here when a developer you have never met uses it for real.**
+<picture><source media="(prefers-color-scheme: dark)" srcset="../images/kinds/developer-tool/3-first-dark.svg"><img src="../images/kinds/developer-tool/3-first-light.svg" width="72" align="left" alt="Step 3: First"></picture> **You get here when a developer you have never met uses it for real.**
 
 <br clear="left">
+
+It is published. This step is about getting one developer to trust it enough to use it in real work.
+
+| | |
+|---|---|
+| **Put your time into** | Docs that work as written and one convincing example. |
+| **Leave for later** | Plugins, integrations and a website. |
 
 - [ ] **Every command or call is documented with an example.** ![high]
 
@@ -67,9 +70,16 @@ Every item says **how** to do it and what **done** looks like.
 
 ## Step 3 to 4: First to Ramen
 
-<img src="../images/stages/4-ramen.svg" width="64" align="left" alt="Step 4"> **You get here at 1,000 downloads a month.**
+<picture><source media="(prefers-color-scheme: dark)" srcset="../images/kinds/developer-tool/4-ramen-dark.svg"><img src="../images/kinds/developer-tool/4-ramen-light.svg" width="72" align="left" alt="Step 4: Ramen"></picture> **You get here at 1,000 downloads a month.**
 
 <br clear="left">
+
+Developers use it. This step is about showing it is looked after: real examples, steady releases and no surprises on upgrade.
+
+| | |
+|---|---|
+| **Put your time into** | Examples, release notes and a guide for the main use. |
+| **Leave for later** | A rewrite or a big new API. |
 
 - [ ] **Your docs link to three real things people built with it.** ![high]
 
@@ -103,9 +113,16 @@ Every item says **how** to do it and what **done** looks like.
 
 ## Step 4 to 5: Ramen to Freedom
 
-<img src="../images/stages/5-freedom.svg" width="64" align="left" alt="Step 5"> **You get here at 10,000 downloads a month.**
+<picture><source media="(prefers-color-scheme: dark)" srcset="../images/kinds/developer-tool/5-freedom-dark.svg"><img src="../images/kinds/developer-tool/5-freedom-light.svg" width="72" align="left" alt="Step 5: Freedom"></picture> **You get here at 10,000 downloads a month.**
 
 <br clear="left">
+
+Projects depend on it. This step is about stability: a 1.0, tests, a security process and more than one person who can ship.
+
+| | |
+|---|---|
+| **Put your time into** | Stability and sharing the release keys. |
+| **Leave for later** | Features that break existing users. |
 
 - [ ] **You released 1.0 and said what stays stable.** ![high]
 

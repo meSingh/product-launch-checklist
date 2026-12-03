@@ -1,15 +1,13 @@
-<p align="center"><a href="../README.md"><img src="../images/banner.svg" alt="Product Launch Checklist by dev.express" width="100%"></a></p>
+<p align="center"><a href="../README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/kinds/open-source-banner-dark.svg"><img src="../images/kinds/open-source-banner-light.svg" width="100%" alt="Product Launch Checklist for open source projects: your code is public on GitHub and anyone can use it. You measure it in GitHub stars."></picture></a></p>
 
-<p align="center"><img src="../images/kinds/open-source.svg" width="100%" alt="Open source project: your code is public on GitHub and anyone can use it. A library, a framework, a self-hosted app, a CLI. You measure it in GitHub stars."></p>
-
-<p>
-  <a href="../README.md#is-your-product-ready-for-people"><img src="../images/stages/1-grind.svg" width="13%" alt="1 Grind"></a>
-  <a href="../README.md#is-your-product-ready-for-people"><img src="../images/stages/2-shipped.svg" width="13%" alt="2 Shipped"></a>
-  <a href="#step-2-to-3-shipped-to-first"><img src="../images/stages/3-first.svg" width="13%" alt="3 First"></a>
-  <a href="#step-3-to-4-first-to-ramen"><img src="../images/stages/4-ramen.svg" width="13%" alt="4 Ramen"></a>
-  <a href="#step-4-to-5-ramen-to-freedom"><img src="../images/stages/5-freedom.svg" width="13%" alt="5 Freedom"></a>
-  <a href="#step-5-to-6-freedom-to-made-it"><img src="../images/stages/6-made-it.svg" width="13%" alt="6 Made it"></a>
-  <a href="#step-6-to-7-made-it-to-s-tier"><img src="../images/stages/7-s-tier.svg" width="13%" alt="7 S-tier"></a>
+<p align="center">
+  <a href="../README.md#open-source-project"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/kinds/open-source/1-grind-dark.svg"><img src="../images/kinds/open-source/1-grind-light.svg" width="13%" alt="Step 1: Grind"></picture></a>
+  <a href="../README.md#open-source-project"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/kinds/open-source/2-shipped-dark.svg"><img src="../images/kinds/open-source/2-shipped-light.svg" width="13%" alt="Step 2: Shipped"></picture></a>
+  <a href="#step-2-to-3-shipped-to-first"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/kinds/open-source/3-first-dark.svg"><img src="../images/kinds/open-source/3-first-light.svg" width="13%" alt="Step 3: First"></picture></a>
+  <a href="#step-3-to-4-first-to-ramen"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/kinds/open-source/4-ramen-dark.svg"><img src="../images/kinds/open-source/4-ramen-light.svg" width="13%" alt="Step 4: Ramen"></picture></a>
+  <a href="#step-4-to-5-ramen-to-freedom"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/kinds/open-source/5-freedom-dark.svg"><img src="../images/kinds/open-source/5-freedom-light.svg" width="13%" alt="Step 5: Freedom"></picture></a>
+  <a href="#step-5-to-6-freedom-to-made-it"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/kinds/open-source/6-made-it-dark.svg"><img src="../images/kinds/open-source/6-made-it-light.svg" width="13%" alt="Step 6: Made it"></picture></a>
+  <a href="#step-6-to-7-made-it-to-s-tier"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/kinds/open-source/7-s-tier-dark.svg"><img src="../images/kinds/open-source/7-s-tier-light.svg" width="13%" alt="Step 7: S-tier"></picture></a>
 </p>
 
 Not public yet? Start with the [open source basics](../README.md#open-source-project). If the project has a website, [Is your product ready for people?](../README.md#is-your-product-ready-for-people) applies to it too.
@@ -24,13 +22,20 @@ Every item says **how** to do it and what **done** looks like.
 
 ## Step 2 to 3: Shipped to First
 
-<img src="../images/stages/3-first.svg" width="64" align="left" alt="Step 3"> **You get here when someone you have never met stars it, opens an issue or sends a pull request.**
+<picture><source media="(prefers-color-scheme: dark)" srcset="../images/kinds/open-source/3-first-dark.svg"><img src="../images/kinds/open-source/3-first-light.svg" width="72" align="left" alt="Step 3: First"></picture> **You get here when someone you have never met stars it, opens an issue or sends a pull request.**
 
 <br clear="left">
 
+Your code is public and it works. Nobody has found it yet. This step is about putting it in front of the people who would use it and making it easy for them to take part.
+
+| | |
+|---|---|
+| **Put your time into** | One community at a time and quick replies. |
+| **Leave for later** | A docs site, a logo and a roadmap. |
+
 - [ ] **You posted it where its users hang out.** ![high]
 
-  **How:** Pick one place, such as Show HN, your language's subreddit or the Discord of the tool it plugs into. Say what it does, why you built it and what is missing. Stay around to answer.<br>
+  **How:** Pick one place: Show HN, the subreddit for your language or framework, or the Discord of the tool it plugs into. Say what it does, why you built it and what is missing. Stay around to answer.<br>
   **Done when:** The post is up and every comment has a reply. Then do the next place.<br>
   📖 [Show HN guidelines](https://news.ycombinator.com/showhn.html)
 
@@ -63,9 +68,16 @@ Every item says **how** to do it and what **done** looks like.
 
 ## Step 3 to 4: First to Ramen
 
-<img src="../images/stages/4-ramen.svg" width="64" align="left" alt="Step 4"> **You get here at 1,000 stars, when people find it without you telling each one.**
+<picture><source media="(prefers-color-scheme: dark)" srcset="../images/kinds/open-source/4-ramen-dark.svg"><img src="../images/kinds/open-source/4-ramen-light.svg" width="72" align="left" alt="Step 4: Ramen"></picture> **You get here at 1,000 stars, when people find it without you telling each one.**
 
 <br clear="left">
+
+Strangers use it. This step is about becoming something people can rely on and find without you: clear docs, steady releases and your first outside contributors.
+
+| | |
+|---|---|
+| **Put your time into** | Docs, releases and helping contributors get their first change merged. |
+| **Leave for later** | Governance and funding. |
 
 - [ ] **Your docs have an example for everything.** ![high]
 
@@ -105,9 +117,16 @@ Every item says **how** to do it and what **done** looks like.
 
 ## Step 4 to 5: Ramen to Freedom
 
-<img src="../images/stages/5-freedom.svg" width="64" align="left" alt="Step 5"> **You get here at 10,000 stars, when the project no longer rests on you alone.**
+<picture><source media="(prefers-color-scheme: dark)" srcset="../images/kinds/open-source/5-freedom-dark.svg"><img src="../images/kinds/open-source/5-freedom-light.svg" width="72" align="left" alt="Step 5: Freedom"></picture> **You get here at 10,000 stars, when the project no longer rests on you alone.**
 
 <br clear="left">
+
+People depend on it. This step is about making sure the project does not stop when you do: shared maintenance, tests, a stable version and a way to pay for the work.
+
+| | |
+|---|---|
+| **Put your time into** | Sharing control and making promises you can keep. |
+| **Leave for later** | A foundation or a company around the project. |
 
 - [ ] **Someone else can merge.** ![high]
 
@@ -133,7 +152,7 @@ Every item says **how** to do it and what **done** looks like.
         - uses: actions/checkout@v4
         - run: npm ci && npm test
   ```
-
+<br>
   **Done when:** New pull requests show a green tick or a red cross from the tests.
 
 - [ ] **At least 3 in 10 merged changes come from other people.** ![medium]
@@ -164,9 +183,16 @@ Every item says **how** to do it and what **done** looks like.
 
 ## Step 5 to 6: Freedom to Made it
 
-<img src="../images/stages/6-made-it.svg" width="64" align="left" alt="Step 6"> **You get here at 30,000 stars.**
+<picture><source media="(prefers-color-scheme: dark)" srcset="../images/kinds/open-source/6-made-it-dark.svg"><img src="../images/kinds/open-source/6-made-it-light.svg" width="72" align="left" alt="Step 6: Made it"></picture> **You get here at 30,000 stars.**
 
 <br clear="left">
+
+The project has a team. This step is about running it the way thousands of users need: releases, security and paid time that do not hang on one person.
+
+| | |
+|---|---|
+| **Put your time into** | Release process, security handling and funding real hours. |
+| **Leave for later** | Work that only one person can do. |
 
 - [ ] **Releases go out without you.** ![high]
 
@@ -183,6 +209,11 @@ Every item says **how** to do it and what **done** looks like.
   **How:** Write the time in `SECURITY.md`, for example "We reply within three working days".<br>
   **Done when:** Your last report was answered inside that time.
 
+- [ ] **Users can see what is coming next.** ![medium]
+
+  **How:** Keep a public roadmap as a pinned issue or a project board.<br>
+  **Done when:** The roadmap was updated in the last month.
+
 - [ ] **Someone is paid to work on it.** ![medium]
 
   **How:** Use sponsorship money, a grant or an employer who funds time on it.<br>
@@ -194,9 +225,16 @@ Every item says **how** to do it and what **done** looks like.
 
 ## Step 6 to 7: Made it to S-tier
 
-<img src="../images/stages/7-s-tier.svg" width="64" align="left" alt="Step 7"> **You get here at 75,000 stars.**
+<picture><source media="(prefers-color-scheme: dark)" srcset="../images/kinds/open-source/7-s-tier-dark.svg"><img src="../images/kinds/open-source/7-s-tier-light.svg" width="72" align="left" alt="Step 7: S-tier"></picture> **You get here at 75,000 stars.**
 
 <br clear="left">
+
+It is part of how people build software. This step is about making sure it outlasts everyone working on it today.
+
+| | |
+|---|---|
+| **Put your time into** | Ownership, long-term support and the projects that build on you. |
+| **Leave for later** | Rewrites that break those projects. |
 
 - [ ] **The project would outlast you.** ![high]
 

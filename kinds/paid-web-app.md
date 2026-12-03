@@ -1,15 +1,13 @@
-<p align="center"><a href="../README.md"><img src="../images/banner.svg" alt="Product Launch Checklist by dev.express" width="100%"></a></p>
+<p align="center"><a href="../README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/kinds/paid-web-app-banner-dark.svg"><img src="../images/kinds/paid-web-app-banner-light.svg" width="100%" alt="Product Launch Checklist for paid web apps: people pay you every month to use it in their browser. You measure it in money each month."></picture></a></p>
 
-<p align="center"><img src="../images/kinds/paid-web-app.svg" width="100%" alt="Paid web app: people pay you every month to use it in their browser. A scheduling tool, an invoicing app, an analytics dashboard, an AI writing tool. You measure it in money each month."></p>
-
-<p>
-  <a href="../README.md#is-your-product-ready-for-people"><img src="../images/stages/1-grind.svg" width="13%" alt="1 Grind"></a>
-  <a href="../README.md#is-your-product-ready-for-people"><img src="../images/stages/2-shipped.svg" width="13%" alt="2 Shipped"></a>
-  <a href="#step-2-to-3-shipped-to-first"><img src="../images/stages/3-first.svg" width="13%" alt="3 First"></a>
-  <a href="#step-3-to-4-first-to-ramen"><img src="../images/stages/4-ramen.svg" width="13%" alt="4 Ramen"></a>
-  <a href="#step-4-to-5-ramen-to-freedom"><img src="../images/stages/5-freedom.svg" width="13%" alt="5 Freedom"></a>
-  <a href="#step-5-to-6-freedom-to-made-it"><img src="../images/stages/6-made-it.svg" width="13%" alt="6 Made it"></a>
-  <a href="#step-6-to-7-made-it-to-s-tier"><img src="../images/stages/7-s-tier.svg" width="13%" alt="7 S-tier"></a>
+<p align="center">
+  <a href="../README.md#is-your-product-ready-for-people"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/kinds/paid-web-app/1-grind-dark.svg"><img src="../images/kinds/paid-web-app/1-grind-light.svg" width="13%" alt="Step 1: Grind"></picture></a>
+  <a href="../README.md#is-your-product-ready-for-people"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/kinds/paid-web-app/2-shipped-dark.svg"><img src="../images/kinds/paid-web-app/2-shipped-light.svg" width="13%" alt="Step 2: Shipped"></picture></a>
+  <a href="#step-2-to-3-shipped-to-first"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/kinds/paid-web-app/3-first-dark.svg"><img src="../images/kinds/paid-web-app/3-first-light.svg" width="13%" alt="Step 3: First"></picture></a>
+  <a href="#step-3-to-4-first-to-ramen"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/kinds/paid-web-app/4-ramen-dark.svg"><img src="../images/kinds/paid-web-app/4-ramen-light.svg" width="13%" alt="Step 4: Ramen"></picture></a>
+  <a href="#step-4-to-5-ramen-to-freedom"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/kinds/paid-web-app/5-freedom-dark.svg"><img src="../images/kinds/paid-web-app/5-freedom-light.svg" width="13%" alt="Step 5: Freedom"></picture></a>
+  <a href="#step-5-to-6-freedom-to-made-it"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/kinds/paid-web-app/6-made-it-dark.svg"><img src="../images/kinds/paid-web-app/6-made-it-light.svg" width="13%" alt="Step 6: Made it"></picture></a>
+  <a href="#step-6-to-7-made-it-to-s-tier"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/kinds/paid-web-app/7-s-tier-dark.svg"><img src="../images/kinds/paid-web-app/7-s-tier-light.svg" width="13%" alt="Step 7: S-tier"></picture></a>
 </p>
 
 Not live yet? Start with [Is your product ready for people?](../README.md#is-your-product-ready-for-people) and the [paid web app basics](../README.md#paid-web-app).
@@ -24,9 +22,16 @@ Every item says **how** to do it and what **done** looks like.
 
 ## Step 2 to 3: Shipped to First
 
-<img src="../images/stages/3-first.svg" width="64" align="left" alt="Step 3"> **You get here when someone you have never met pays you.**
+<picture><source media="(prefers-color-scheme: dark)" srcset="../images/kinds/paid-web-app/3-first-dark.svg"><img src="../images/kinds/paid-web-app/3-first-light.svg" width="72" align="left" alt="Step 3: First"></picture> **You get here when someone you have never met pays you.**
 
 <br clear="left">
+
+Your product is live and almost nobody knows. This step is about finding the first people who have the problem and learning from them one at a time. Nothing here needs an audience or a budget.
+
+| | |
+|---|---|
+| **Put your time into** | Talking to people with the problem and watching them use the product. |
+| **Leave for later** | Ads, search pages and features nobody has asked for. |
 
 - [ ] **You have a list of 20 people with the problem, by name.** ![high]
 
@@ -70,9 +75,16 @@ Every item says **how** to do it and what **done** looks like.
 
 ## Step 3 to 4: First to Ramen
 
-<img src="../images/stages/4-ramen.svg" width="64" align="left" alt="Step 4"> **You get here at $1k a month, without pushing every sale yourself.**
+<picture><source media="(prefers-color-scheme: dark)" srcset="../images/kinds/paid-web-app/4-ramen-dark.svg"><img src="../images/kinds/paid-web-app/4-ramen-light.svg" width="72" align="left" alt="Step 4: Ramen"></picture> **You get here at $1k a month, without pushing every sale yourself.**
 
 <br clear="left">
+
+A stranger paid, so the product can be sold. Now you find out whether that was luck. This step is about repeating the sale until you know where customers come from and why they buy.
+
+| | |
+|---|---|
+| **Put your time into** | The one channel that already works and what your customers tell you. |
+| **Leave for later** | A second channel, hiring and redesigns. |
 
 - [ ] **Ten customers who are not your friends.** ![high]<br>
   Friends pay to be kind. Strangers pay because it works.
@@ -117,9 +129,16 @@ Every item says **how** to do it and what **done** looks like.
 
 ## Step 4 to 5: Ramen to Freedom
 
-<img src="../images/stages/5-freedom.svg" width="64" align="left" alt="Step 5"> **You get here at $10k a month, enough to replace a day job.**
+<picture><source media="(prefers-color-scheme: dark)" srcset="../images/kinds/paid-web-app/5-freedom-dark.svg"><img src="../images/kinds/paid-web-app/5-freedom-light.svg" width="72" align="left" alt="Step 5: Freedom"></picture> **You get here at $10k a month, enough to replace a day job.**
 
 <br clear="left">
+
+The product pays for itself. This step is about making that income steady enough to live on: customers who stay, a channel you can measure and a product that survives a bad week.
+
+| | |
+|---|---|
+| **Put your time into** | Keeping the customers you have and knowing your numbers. |
+| **Leave for later** | Enterprise plans and a second product. |
 
 - [ ] **You can describe one way of getting customers in numbers.** ![high]
 
@@ -159,9 +178,16 @@ Every item says **how** to do it and what **done** looks like.
 
 ## Step 5 to 6: Freedom to Made it
 
-<img src="../images/stages/6-made-it.svg" width="64" align="left" alt="Step 6"> **You get here at $30k a month.**
+<picture><source media="(prefers-color-scheme: dark)" srcset="../images/kinds/paid-web-app/6-made-it-dark.svg"><img src="../images/kinds/paid-web-app/6-made-it-light.svg" width="72" align="left" alt="Step 6: Made it"></picture> **You get here at $30k a month.**
 
 <br clear="left">
+
+You live off the product. This step is about turning it into a business that keeps working when you are not at the keyboard.
+
+| | |
+|---|---|
+| **Put your time into** | Handing work to other people and spreading your risk. |
+| **Leave for later** | Building for one big customer. |
 
 - [ ] **Someone else answers support or ships code.** ![high]
 
@@ -178,6 +204,16 @@ Every item says **how** to do it and what **done** looks like.
   **How:** Keep investing in the second channel until it produces every month.<br>
   **Done when:** Both channels have brought customers three months in a row.
 
+- [ ] **You write down your numbers every month.** ![high]
+
+  **How:** On the first of each month, record revenue, new customers, cancellations and costs in one sheet.<br>
+  **Done when:** The sheet has the last three months and you can see the trend.
+
+- [ ] **Someone qualified handles your books and tax.** ![medium]
+
+  **How:** Hire an accountant who knows online businesses in your country. Give them access to your payment dashboard.<br>
+  **Done when:** Your last tax filing was prepared by them.
+
 - [ ] **You took a week off and nothing broke.** ![medium]
 
   **How:** Book the week. Tell whoever covers you how to reach you in an emergency only.<br>
@@ -189,9 +225,16 @@ Every item says **how** to do it and what **done** looks like.
 
 ## Step 6 to 7: Made it to S-tier
 
-<img src="../images/stages/7-s-tier.svg" width="64" align="left" alt="Step 7"> **You get here at $100k a month.**
+<picture><source media="(prefers-color-scheme: dark)" srcset="../images/kinds/paid-web-app/7-s-tier-dark.svg"><img src="../images/kinds/paid-web-app/7-s-tier-light.svg" width="72" align="left" alt="Step 7: S-tier"></picture> **You get here at $100k a month.**
 
 <br clear="left">
+
+The business runs without you in the daily work. This step is about becoming the name people think of first in your field.
+
+| | |
+|---|---|
+| **Put your time into** | Your brand, referrals and the people who own each area. |
+| **Leave for later** | Anything that pulls you back into daily tasks. |
 
 - [ ] **People search for your product by name.** ![high]
 
@@ -202,6 +245,11 @@ Every item says **how** to do it and what **done** looks like.
 
   **How:** Write down who decides in each area. Hire or promote where the answer is still you.<br>
   **Done when:** A full month passes without you making a day-to-day decision in any of them.
+
+- [ ] **Your team ships improvements you did not plan yourself.** ![medium]
+
+  **How:** Give each area a goal and let its owner decide how to reach it.<br>
+  **Done when:** The last release included work you first saw when it was done.
 
 - [ ] **Customers bring in new customers, and you can show it in numbers.** ![high]
 

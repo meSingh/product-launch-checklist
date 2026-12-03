@@ -1,15 +1,11 @@
-<p align="center"><a href="../README.md"><img src="../images/banner.svg" alt="Product Launch Checklist by dev.express" width="100%"></a></p>
+<p align="center"><a href="../README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/kinds/one-time-product-banner-dark.svg"><img src="../images/kinds/one-time-product-banner-light.svg" width="100%" alt="Product Launch Checklist for one-time products: people pay once and download it. You measure it in money each month."></picture></a></p>
 
-<p align="center"><img src="../images/kinds/one-time-product.svg" width="100%" alt="One-time product: people pay once and download it. A template, a starter kit, a UI kit, a course, an ebook. You measure it in money each month."></p>
-
-<p>
-  <a href="../README.md#is-your-product-ready-for-people"><img src="../images/stages/1-grind.svg" width="13%" alt="1 Grind"></a>
-  <a href="../README.md#is-your-product-ready-for-people"><img src="../images/stages/2-shipped.svg" width="13%" alt="2 Shipped"></a>
-  <a href="#step-2-to-3-shipped-to-first"><img src="../images/stages/3-first.svg" width="13%" alt="3 First"></a>
-  <a href="#step-3-to-4-first-to-ramen"><img src="../images/stages/4-ramen.svg" width="13%" alt="4 Ramen"></a>
-  <a href="#step-4-to-5-ramen-to-freedom"><img src="../images/stages/5-freedom.svg" width="13%" alt="5 Freedom"></a>
-  <a href="#step-5-and-beyond"><img src="../images/stages/6-made-it.svg" width="13%" alt="6 Made it"></a>
-  <a href="#step-5-and-beyond"><img src="../images/stages/7-s-tier.svg" width="13%" alt="7 S-tier"></a>
+<p align="center">
+  <a href="../README.md#is-your-product-ready-for-people"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/kinds/one-time-product/1-grind-dark.svg"><img src="../images/kinds/one-time-product/1-grind-light.svg" width="13%" alt="Step 1: Grind"></picture></a>
+  <a href="../README.md#is-your-product-ready-for-people"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/kinds/one-time-product/2-shipped-dark.svg"><img src="../images/kinds/one-time-product/2-shipped-light.svg" width="13%" alt="Step 2: Shipped"></picture></a>
+  <a href="#step-2-to-3-shipped-to-first"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/kinds/one-time-product/3-first-dark.svg"><img src="../images/kinds/one-time-product/3-first-light.svg" width="13%" alt="Step 3: First"></picture></a>
+  <a href="#step-3-to-4-first-to-ramen"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/kinds/one-time-product/4-ramen-dark.svg"><img src="../images/kinds/one-time-product/4-ramen-light.svg" width="13%" alt="Step 4: Ramen"></picture></a>
+  <a href="#step-4-to-5-ramen-to-freedom"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/kinds/one-time-product/5-freedom-dark.svg"><img src="../images/kinds/one-time-product/5-freedom-light.svg" width="13%" alt="Step 5: Freedom"></picture></a>
 </p>
 
 Not on sale yet? Start with [Is your product ready for people?](../README.md#is-your-product-ready-for-people) and the [one-time product basics](../README.md#one-time-product).
@@ -24,9 +20,16 @@ Every item says **how** to do it and what **done** looks like.
 
 ## Step 2 to 3: Shipped to First
 
-<img src="../images/stages/3-first.svg" width="64" align="left" alt="Step 3"> **You get here when someone you have never met buys it.**
+<picture><source media="(prefers-color-scheme: dark)" srcset="../images/kinds/one-time-product/3-first-dark.svg"><img src="../images/kinds/one-time-product/3-first-light.svg" width="72" align="left" alt="Step 3: First"></picture> **You get here when someone you have never met buys it.**
 
 <br clear="left">
+
+It is on sale. This step is about getting it in front of people who need it and proving that one of them will pay.
+
+| | |
+|---|---|
+| **Put your time into** | A free piece worth sharing and feedback from real users. |
+| **Leave for later** | Discounts, bundles and affiliates. |
 
 - [ ] **Five people have tried it and told you what was missing.** ![high]
 
@@ -60,9 +63,16 @@ Every item says **how** to do it and what **done** looks like.
 
 ## Step 3 to 4: First to Ramen
 
-<img src="../images/stages/4-ramen.svg" width="64" align="left" alt="Step 4"> **You get here at $1k a month.**
+<picture><source media="(prefers-color-scheme: dark)" srcset="../images/kinds/one-time-product/4-ramen-dark.svg"><img src="../images/kinds/one-time-product/4-ramen-light.svg" width="72" align="left" alt="Step 4: Ramen"></picture> **You get here at $1k a month.**
 
 <br clear="left">
+
+A stranger bought it. This step is about sales that come from more than your own posts: proof from buyers, pages that rank in search and an email list.
+
+| | |
+|---|---|
+| **Put your time into** | Showing what buyers made and collecting emails. |
+| **Leave for later** | A second product. |
 
 - [ ] **Ten buyers who are not your friends.** ![high]
 
@@ -97,9 +107,16 @@ Every item says **how** to do it and what **done** looks like.
 
 ## Step 4 to 5: Ramen to Freedom
 
-<img src="../images/stages/5-freedom.svg" width="64" align="left" alt="Step 5"> **You get here at $10k a month.**
+<picture><source media="(prefers-color-scheme: dark)" srcset="../images/kinds/one-time-product/5-freedom-dark.svg"><img src="../images/kinds/one-time-product/5-freedom-light.svg" width="72" align="left" alt="Step 5: Freedom"></picture> **You get here at $10k a month.**
 
 <br clear="left">
+
+It sells every month. This step is about income that continues when you go quiet, and giving past buyers a reason to come back.
+
+| | |
+|---|---|
+| **Put your time into** | Search, your email list and what past buyers need next. |
+| **Leave for later** | Rebuilding the product from scratch. |
 
 - [ ] **Sales come in during months you post nothing.** ![high]
 

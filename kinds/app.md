@@ -1,15 +1,11 @@
-<p align="center"><a href="../README.md"><img src="../images/banner.svg" alt="Product Launch Checklist by dev.express" width="100%"></a></p>
+<p align="center"><a href="../README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/kinds/app-banner-dark.svg"><img src="../images/kinds/app-banner-light.svg" width="100%" alt="Product Launch Checklist for apps people install: people download it onto their phone, computer or browser. You measure it in users or installs, or money if it is paid."></picture></a></p>
 
-<p align="center"><img src="../images/kinds/app.svg" width="100%" alt="App people install: people download it onto their phone, computer or browser. An iPhone or Android app, a Mac or Windows app, a browser extension. You measure it in users or installs, or money if it is paid."></p>
-
-<p>
-  <a href="../README.md#is-your-product-ready-for-people"><img src="../images/stages/1-grind.svg" width="13%" alt="1 Grind"></a>
-  <a href="../README.md#is-your-product-ready-for-people"><img src="../images/stages/2-shipped.svg" width="13%" alt="2 Shipped"></a>
-  <a href="#step-2-to-3-shipped-to-first"><img src="../images/stages/3-first.svg" width="13%" alt="3 First"></a>
-  <a href="#step-3-to-4-first-to-ramen"><img src="../images/stages/4-ramen.svg" width="13%" alt="4 Ramen"></a>
-  <a href="#step-4-to-5-ramen-to-freedom"><img src="../images/stages/5-freedom.svg" width="13%" alt="5 Freedom"></a>
-  <a href="#step-5-and-beyond"><img src="../images/stages/6-made-it.svg" width="13%" alt="6 Made it"></a>
-  <a href="#step-5-and-beyond"><img src="../images/stages/7-s-tier.svg" width="13%" alt="7 S-tier"></a>
+<p align="center">
+  <a href="../README.md#is-your-product-ready-for-people"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/kinds/app/1-grind-dark.svg"><img src="../images/kinds/app/1-grind-light.svg" width="13%" alt="Step 1: Grind"></picture></a>
+  <a href="../README.md#is-your-product-ready-for-people"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/kinds/app/2-shipped-dark.svg"><img src="../images/kinds/app/2-shipped-light.svg" width="13%" alt="Step 2: Shipped"></picture></a>
+  <a href="#step-2-to-3-shipped-to-first"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/kinds/app/3-first-dark.svg"><img src="../images/kinds/app/3-first-light.svg" width="13%" alt="Step 3: First"></picture></a>
+  <a href="#step-3-to-4-first-to-ramen"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/kinds/app/4-ramen-dark.svg"><img src="../images/kinds/app/4-ramen-light.svg" width="13%" alt="Step 4: Ramen"></picture></a>
+  <a href="#step-4-to-5-ramen-to-freedom"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/kinds/app/5-freedom-dark.svg"><img src="../images/kinds/app/5-freedom-light.svg" width="13%" alt="Step 5: Freedom"></picture></a>
 </p>
 
 Not in people's hands yet? Start with the [app basics](../README.md#app-people-install).
@@ -24,9 +20,16 @@ Every item says **how** to do it and what **done** looks like.
 
 ## Step 2 to 3: Shipped to First
 
-<img src="../images/stages/3-first.svg" width="64" align="left" alt="Step 3"> **You get here when someone you have never met installs it and leaves a review.**
+<picture><source media="(prefers-color-scheme: dark)" srcset="../images/kinds/app/3-first-dark.svg"><img src="../images/kinds/app/3-first-light.svg" width="72" align="left" alt="Step 3: First"></picture> **You get here when someone you have never met installs it and leaves a review.**
 
 <br clear="left">
+
+The app is out. This step is about getting it onto real devices and learning where people get stuck in their first minute.
+
+| | |
+|---|---|
+| **Put your time into** | The first-run experience and feedback from the first ten users. |
+| **Leave for later** | Store ads and extra platforms. |
 
 - [ ] **Ten people you know installed it and told you where they got stuck.** ![high]
 
@@ -65,9 +68,16 @@ Every item says **how** to do it and what **done** looks like.
 
 ## Step 3 to 4: First to Ramen
 
-<img src="../images/stages/4-ramen.svg" width="64" align="left" alt="Step 4"> **You get here at 1,000 users, or $1k a month for a paid app.**
+<picture><source media="(prefers-color-scheme: dark)" srcset="../images/kinds/app/4-ramen-dark.svg"><img src="../images/kinds/app/4-ramen-light.svg" width="72" align="left" alt="Step 4: Ramen"></picture> **You get here at 1,000 users, or $1k a month for a paid app.**
 
 <br clear="left">
+
+Strangers install it. This step is about being found in the store, earning ratings and keeping the people who try it.
+
+| | |
+|---|---|
+| **Put your time into** | Your store listing, ratings and week-one retention. |
+| **Leave for later** | New features for users who have already left. |
 
 - [ ] **The words people search for in the store are in your name or first line.** ![high]
 
@@ -109,9 +119,16 @@ Every item says **how** to do it and what **done** looks like.
 
 ## Step 4 to 5: Ramen to Freedom
 
-<img src="../images/stages/5-freedom.svg" width="64" align="left" alt="Step 5"> **You get here at 10,000 users, or $10k a month for a paid app.**
+<picture><source media="(prefers-color-scheme: dark)" srcset="../images/kinds/app/5-freedom-dark.svg"><img src="../images/kinds/app/5-freedom-light.svg" width="72" align="left" alt="Step 5: Freedom"></picture> **You get here at 10,000 users, or $10k a month for a paid app.**
 
 <br clear="left">
+
+People use it every week. This step is about a strong rating, users who stay and one source of installs you can count on.
+
+| | |
+|---|---|
+| **Put your time into** | Retention and the one install channel that works. |
+| **Leave for later** | A second app. |
 
 - [ ] **4 stars or more, from at least 50 ratings.** ![high]
 
